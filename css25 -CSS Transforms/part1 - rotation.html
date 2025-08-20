@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <!-- Uses of CSS Transforms is shown in the attached images img1, img2 ...so on !! -->
+    <style>
+        .container{
+            border: 3px solid magenta;
+            color: white;
+            width: 80vw;
+            height: 80vh;
+            display:flex;
+            /* to bring items inside this container ; at centre of the container */
+            justify-content: center;
+            align-items: center;
+        }
+        /* TRANSFORM PROPERTIES ARE APPLIED ON TRANSFORMING-ELEMENTS/ITEMS ; NOT ON THE CONTAINER */
+        .box{
+            border: 3px solid rgb(93, 0, 255);
+            background-color: rgb(26, 122, 149);
+            width: 100px;
+            height: 100px;
+            display: flex;
+            /* use these flex properties now : to bring the text "BOX" to the centre */
+            justify-content: center;
+            align-items: center;
+            transform: rotate(45deg); /*to rotate by 45 degrees*/
+            transform: rotate(0.5turn); /*where 1 turn means 360 degrees back to normal place*/
+
+            /* ROTATION ABOUT A PARTICULAR AXIS */
+
+            /* Rotate along x axis means like you holding a book vertical, then you can rotate it forward or backward : so rotate by 90 means its top part comes forward as a single line */
+            transform: rotateX(60deg);
+            /* Rotate along y axis means like you holding a book vertical, then you can rotate it leftward or rightward : so rotate by 90 means its side part comes forward as a single line */
+            transform: rotateY(90deg);
+            /* Rotate along z axis means like you holding a book with its cover towards you ; like imagine that the axis is pasisng through centre of front cover and axuis is going inside the ccomputer screen, then you can rotate it leftward or rightward to make it indirectly rotate along the z-axis itself !! */
+            transform: rotateZ(45deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

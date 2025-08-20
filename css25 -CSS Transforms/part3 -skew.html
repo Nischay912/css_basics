@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .container {
+            border: 3px solid magenta;
+            color: white;
+            width: 80vw;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            border: 3px solid rgb(93, 0, 255);
+            background-color: rgb(26, 122, 149);
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* transform: skew(10deg); */
+            transform: skew(45deg); 
+            /* can skew along x OR y axis too ; for direction of skewing we can see the rotation.html page too !! */
+            transform: skewY(24deg);
+            /* Basically , skew alonng y-axis means to stretch the box holding it form top left and bottom right and stretch it , so on.... */
+
+            /*REMEMBER THAT :SKEW PROPERTY NOT APPLICABLE ALONG Z-AXIS */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

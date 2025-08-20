@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More about CSS Selectors</title>
+    <style>
+        /* Selects the .box class which is 1st child of its parent */
+        .box:first-child{
+            color:red;
+        }
+        /* to select first line of any element */
+        p::first-line{
+           color:magenta; 
+        }
+        /* (*) used along with here to select all elements of boxes here*/
+        .boxes *{
+            border:2px solid black;
+        }
+        /* attribute selector; applies on all attributes of a tag/element ; wheteher it be a new attribute made by you OR on common attributes too like class OR id like[class="box1"],etc.  */
+        [att="a1"]{
+            padding:40px;
+        }
+        /* can group various selectors too using (,) & the property will be applied to all of them !! */
+        p,[att="a3"]{
+            padding:35px;
+        }
+        /* nth child pseudo selector */
+        .box:nth-child(odd){ 
+        /* It means that select the box child , which is the mentioned "nth child of its parent" */
+            /*can put odd/even to select all the odd children or even ; can put number also to select the class which is that nth child */
+            background-color: aqua;
+        }
+        /* it selects the box class which is 2nd last child of its parent : here the .box class has parent div class boxes : which has 4 child : 3 box and last is p : so it selects the 2nd last child which is box3 as last child of parent (boxes) of box is p ; not this box3 */
+        .box:nth-last-child(2){
+            background-color: red;
+        }
+        /* Now this id used to dynamically insert elements in HTML using CSS */
+        .boxes::before{ 
+            content:"Inserted before everything else in the boxes class !!";
+            background-color:rgb(178, 178, 250);
+        }
+        /* inserts elements before all current elements in the boxes class
+        SIMILARLY "AFTER" keyword can be used too here to place elments after the current elements in the boxes class here !! */
+        .boxes::after{
+            content:"Inserted after everything else in the boxes class !!";
+            background-color:rgb(235, 255, 174);
+        }
+
+        /* ALL THESE HAVING (::) ARE CALLED PSEUDO-ELEMENTS ; AND (:) ARE CALLED PSEUDO-SELECTORS */
+
+        /* Used to set color for selecting various texts on the webpage ; can be used for particular elements too using .boxe::selection ; otherwise if used alone , it applies on the entire webpage !! */
+        ::selection{
+            color:magenta;
+            background-color:blueviolet;
+        }
+        /* To select the 1st letter of an element and apply change son it like colors and casing of it too: upper or lower cases !!*/
+        .box::first-letter{
+            text-transform: lowercase;
+            color:white;
+            background-color: rgb(246, 125, 246);
+            font-size: 35px;
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div att="a1" class="box">I am box1</div>
+        <div att="a2" class="box">I am box2</div>
+        <div att="a3" class="box">I am box3</div>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim tenetur harum sint mollitia perspiciatis, esse deleniti quidem iste voluptatibus, aspernatur adipisci! Animi architecto at repellendus ex voluptatibus, placeat sequi saepe dicta est consequatur cupiditate odit iure repellat. Autem illo necessitatibus adipisci, sit blanditiis velit animi?</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors -- Testing</title>
+    <style>
+        h1{
+            color:red;
+            background-color: hsl(194.2,88.6%,44.6%); /*same as types seen in color , it can be applied for background color of texts in CSS too*/
+        }
+        h2{
+            color:#dc1166; /*go on https://html-color.codes/ and get hex color code*/
+        }
+        h3{
+            color:rgb(13,167,215) /*go on same link above where rgb code is here too: its rgb(red:,green:,blue: ; where all varies from 0-255 in range : for white put all 255 each ; for black put all 0 each and for other colors intermediate values used !!*/
+        }
+        h4{
+            color:rgba(13,167,215,0.35654) /*it has an extra factor a:alpha which lies between 0 and 1 : 1 is default value, and can be decimal : used to maintain opacity of the color shade :(Opacity is the degree to which content behind an element is hidden, and is the opposite of transparency.) */
+        }
+        h5{
+            color:hsl(194.2,88.6%,44.6%); /*can get it from same link above*/
+        }
+        h6{
+
+        color:hsl(194.2,88.6%,44.6%,0.2345) /*again aplha factor here same as in rgba*/
+        }
+    </style>
+</head>
+<body>
+    Various ways to give colors to text !!
+    <h1>using color keywords</h1>
+    <h2>using hex color codes using hex values</h2>
+    <h3>using rgb color codes</h3>
+    <h4>using rgba color codes</h4>
+    <h5>using hue:(h for hue :type of color ; s for saturation of color ; l for lightness of color</h5>
+    <h6>using huea : same as above rgba here also an alpha factor may be there</h6>
+</body>
+</html>

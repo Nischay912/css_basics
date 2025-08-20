@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <style>
+    /* Reset default margin and box-sizing */
+    * {
+      box-sizing: border-box; /* ADDED: Ensures padding/border don’t affect layout */
+      margin: 0;              /* ADDED */
+      padding: 0;             /* ADDED */
+    }
+
+    /* Centering the container on screen */
+    body {
+      display: flex;                  /* ADDED */
+      justify-content: center;       /* ADDED */
+      align-items: center;           /* ADDED */
+      height: 100vh;                 /* ADDED: Full viewport height */
+      background: #222;              /* ADDED: Dark background for contrast */
+    }
+
+    .container {
+      position: relative;
+      width: 80vw;
+      height: 80vh;
+      background-color: #1e90ff;     /* CHANGED: Softer blue for modern look */
+      overflow: hidden;              /* ADDED: Prevent ball from overflowing */
+      border-radius: 10px;           /* ADDED: Rounded container corners */
+    }
+
+    .ball {                          /* RENAMED: from .box to .ball for clarity */
+      position: absolute;
+      width: 60px;                   /* CHANGED: Reduced size for smoother motion */
+      height: 60px;                  /* CHANGED: same as width to keep circular */
+      background-color: red;
+      border-radius: 50%;            /* CHANGED: Perfect circle instead of 70px */
+      animation: 
+        moveX 3s linear infinite,    /* CHANGED: renamed x-axis to moveX */
+        bounceY 1s ease-out infinite alternate; /* CHANGED: renamed y-axis to bounceY */
+    }
+
+    /* Horizontal movement animation */
+    @keyframes moveX {               /* RENAMED: from x-axis */
+      from {
+        left: 0;
+      }
+      to {
+        left: calc(100% - 60px);     /* CHANGED: Prevent ball from going out */
+      }
+    }
+
+    /* Vertical bounce animation */
+    @keyframes bounceY {             /* RENAMED: from y-axis */
+      from {
+        bottom: 0;
+      }
+      to {
+        bottom: 70%;                 /* CHANGED: From 80% to 70% for smoother bounce */
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="ball"></div>         <!-- RENAMED: from class="box" to class="ball" -->
+  </div>
+</body>
+</html>

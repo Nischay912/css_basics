@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+    <!-- This ensure a smooth transition to go from one property to the other , so that it appears appealing to the eyes ; exmaple : appearance of sidebar to pop out when we click three lines at the side on a website !! -->
+    <style>
+        .container{
+            background-color: purple;
+            width:50vw;
+            height:40vw;
+        }
+        .box{
+            background-color: rgb(86, 244, 255);
+            width: 60px;
+            height:20px;
+            /* we have 4 functions that we use inside transition function !! */
+
+            /* we can apply on mutliple properties too seperated by spaces OR apply on all properties using value of transition-property : "all" !! */
+            transition-property: transform background-color; /*tells that we have to apply transition on which property */
+            transition-duration: 3s; /*tells the time taken for the transition to complete*/
+            transition-timing-function:ease-in-out; /*can choose the type of transition to take place*/
+            transition-delay: 2s; /*this tells the time taken before the transition is applied ; when we go to inspect > we then uncheck the transform property and later again when check it : so the time taken to uncheck it OR the time taken to check it is this "delay" i.e. when youo click uncheck/check , it wont uncheck/check immediately , but after this delay of 2s: and the time taken for it to tranform and reach the desired new place is told by "duration"*/
+
+            /* YOU CAN SEE HOW DIFFERENT TRANSITION TIMING FUNCTIONS WORK BY GOING ON "INSPECT" > THEN A PURPLE ICON NEAR THE TIMING FUNCTION THERE : AFTER WHICH WE CAN SEE THE SPEED AND WAY OF TRANSITION IN THE PURPLE BAR ABOVE HOW IT MOVES ; AND THEN YOU CAN ALSO CREATE AND ADJUST YOUR OWN TIMING FUNCTION BY MOVING AAND ADJUSTING THE TWO PURPLE CIRCLE THAT ARE PRESENT THERE & SEE THE EFFECT ON THE PURPLE MOVING BAR ABOVE SHOWING THE TRANSITION HAPPENING DUE TO THOSE CHANGES : WHATEVER YOU LIKE "COPY PASTE IN THE TIMING FUCNTION ABOVE AND IT WILL WORK !! */
+
+            /* You can merge the above 4 properties into a single line too as follows : */
+            /* i.e in the same line write the properties in the same order as seen above : just keep in a single line now & if its to be applied on 2 or more ; seperate them using (,) !! */
+            transition: transform 3s ease-in-out 2s, background-color 3s ease-in-out 2s;
+
+            /* ALSO SYNTAX YOU CAN ALWAYS GET BY HOVERING OVER A KEYWORD HERE AND CLICK ON "MDN REFERENCE" TO GET THE FULL SYNTAX AND HOW TO USE THEM & SO ON .... */
+        }
+        .tr{
+            /* the transform property we learnt earlier used : if we go at inspect and uncheck this property and then check it ; it gives a transition to the box immediately ; which is not smooth : so we use transitions to make this transition of box to occur smoothly : also scale added so we can scale i.e. enlarge the box too smoothly as the transition proceeds smoothly!! */
+            transform: translateX(300px) translateY(300px) scale(2); 
+            /* now when transition applied on this backgorund color too ; when we go inspect > remove this "tr" class then after 2s delay it applies and goes back to original place translating and also changing color back to "aqua" smoothly : later when tr written again inside div class along with box : it comes back to its place with color smoothly transitioning from aqua to red now !!*/
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box tr"></div>
+    </div>
+</body>
+</html>
+        

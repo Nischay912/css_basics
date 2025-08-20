@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            color: rgb(255, 255, 255);
+            height:600px;
+            border: 3px solid maroon;
+            display: grid;
+            grid-template-columns: 120px 100px;
+            grid-template-rows: 100px 100px 100px;
+            /* gap: 34px; --  can be used to give gap both row and column gaps together included !!*/ 
+            row-gap: 15px;
+            column-gap: 8px;
+            /* you can set these as the row and column gaps between the items : WE PREFER NOT TO USE PADDING IN FLEXBOX & GRID , BUT RATHE RUSE GAPS !! */
+
+            justify-items: center;
+            align-items: center;
+            /* same as flexbox these are to align and justify them in their respective grid cells */
+            /* can be seen in INSPECT > CONTAINER > grid button there click > analyze easily there !! */
+            /* And like seen in flexbox : here also go to inspect and click and press backspace on current value fo justify-content OR align-items and then use up|down arrow keys to see result for different values and whatever looks good put in main source code too here !! */
+
+        }
+        .item {
+            border: 4px solid purple;
+            background-color: purple;
+            height: 60px;
+            width:50px;
+        }
+        .item-2{
+            /* these makes it to come at start along cross-axis & end along main-axis in their RESPECTIVE GRID-CELLS*/
+            /* IN FLEXBOX IT DOES WITHIN FLEXBOX , AND HERE DOES WITHIN THE INDIVIDUAL GRID-CELLS !! */
+            align-self: start;
+            justify-self: end;
+            /* to assign align properties to a individual items too !! */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item item-2">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+            width: 80vw;
+            /* grid-template-columns: 1fr 1fr 1fr; */
+            /* the above line can be replaced by syntax :-
+                grid-template-column: repeat(4, 1fr); */
+            grid-template-columns: repeat(3, 1fr);
+            /* makes it to have 1fr 1fr 1fr ; to be replaced by this !!*/
+        }
+        .item {
+            border: 3px solid purple;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

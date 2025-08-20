@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+            width: 80vw;
+
+            grid-template-columns: repeat(4,minmax(50px, 1fr));
+            /* minmax is used to tell that minm it will take 100px width and maxm 1 fr : where 1fr is calculated by dividing the 80w width of conatiner into 4 parts i.e. 1/4th of it : like learnt in part6 too !!*/
+        }
+        .item {
+            border: 3px solid purple;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

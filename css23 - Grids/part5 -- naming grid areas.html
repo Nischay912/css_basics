@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+            /* making area similar to the img we had of grid areas example */
+            grid-template-areas: "nav nav nav" /*mentioned three times to make nav take area of three spaces there and form navbar like seen in the imag attached */
+                                "side article article"
+                                "footer footer footer";
+        }
+        .item {
+            color: white;
+            border: 4px solid purple;
+            height: 60px;
+            /* width: 60px; */ 
+            /* commented out to let browser give width accordingly */
+        }
+        .item-1{
+            grid-area: nav;
+            /* to make item 1 to take the grid area that we made named nav*/
+            background-color: purple;
+        }
+        .item-2{
+            grid-area: side;
+            background-color: rgb(106, 106, 255);
+        }
+        .item-3{
+            grid-area: article;
+            background-color: rgb(6, 196, 41);
+        }
+        .item-4{
+            grid-area: footer;
+            background-color: rgb(163, 67, 67);
+        }
+        
+        .item-5{
+            /*grid-area: nav;*/ /*you can do this now to overlap anothe ritem onto the area taken by nav i.e. overlap on "1" */
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div> 
+        <!-- takes the leftout single place for it as its grid area not mentioned for it !!-->
+    </div>
+</body>
+</html>

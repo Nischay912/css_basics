@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+            grid-template-columns: 120px 100px;
+            grid-template-rows: 100px 100px 100px;
+        }
+        .item {
+            border: 2px solid purple;
+            height: 60px;
+            width: 60px;
+        }
+        .item-4{
+            /* tells that the grid lines that we see in inspect ; based on that : item-4 ka row start from 1 and row end at 2 & its column start at column 1 and end at column 2 : which makes 4 come at position of 1 eventually : and automatically it pushes 1 to the next position on the right in the grid: AS WE KNOW AND SAW IN COPY NOTES THAT THE POSITIONS IN GRID COMES IN DIRCETION : left > right> next row left > right > next row let > right ...so on !!*/
+            grid-row: 1/2;
+            grid-column: 1/2;
+            /* can also be written as :
+                grid-row-start: 1;
+                grid-row-end: 2;
+                
+                grid-column-start: 1
+                grid-column-end: 2*/
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item item-4">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

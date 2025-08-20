@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solution</title>
+    <style>
+            /* font style imported here */
+            @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Libertinus+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+            *{ /*can be done to make overall anything on which margin padding not there to be 0 by default*/
+                /* TRY TO HAVE THIS AT TOP USUALLY ALWAYS */
+                margin: 0;
+                padding:0;
+            }
+          body {
+            background-color: rgb(159, 159, 157); /*step1 : as per the given card backgroud given*/
+            padding: 100px; /*to make it come a bit away from sides of the webpage */
+          }
+          .card {
+            /*step3* give background color white for card and ajdust heights and all*/
+
+            /*keep adjusting height and width whenever content overflowing*/
+
+            width: 233px;
+            /* height: 430px; */
+            /* step 16 : you can remove height it will auto adjusts based on width given */
+            background-color: white;
+            border-radius: 10px; /*to make it curver border : increase px to increase the curve*/
+            /* step 17 :after removing height you can do bottom padding to leave some space for buttons as needed :*/
+            padding: 0 0 15px 0;
+          }
+          /* step6 : we now have to make image at centre in top : so simply give equal padding from all sides : outer div was 233px and inner img width was 133px : gap of 10 is there so lets pad it 5 from all sides */
+
+          /* we now are styling div.image so that img also gets editted as it lies there : no need to give class to img tag REMEMBER !! */
+          .image {
+            padding: 5px; /*shortcut is just p5 and enter*/
+          }
+          .image img {
+            border-radius: 10px; /*same as outer card, curve given to the image lying inside*/
+          }
+          /* now dont directly try to style capsules : always try to select child too in that div ALWAYS MAKE PRACTICE REMEMBER : so lets style the span present in capsules */
+          .capsules span {
+            color :rgb(177, 177, 177);
+            /* step 12: border radius them to look curve like in card */
+            border: 1px solid gray; /*to keep light color you can reduce pixels or choose lighter color lightness*/
+            border-radius: 9px;
+            padding: 0px 6px; /*lhs 1px give padding from top bottom and rhs 5px gives from left and right*/
+            /* step 13: padding given here to make the text inside capsule look a bit away from the border neatly */
+            /* LEARN THAT 0PX 6 PX LOOKS ACTUALLY GOOD ON CAPSULES : FOR NEXT TIME */
+          }
+          .capsules {
+            /* step 14: now we want the capsules to be somewhere away from left border of card and have some space from image too ; so use "padding" */
+            padding: 2px 30px 2px 25px;
+            /*  Memory:
+            1 value → all sides se gives padding
+
+            2 values → top & bottom | left & right : padding
+
+            3 values → top | left & right | bottom :padding
+
+            4 values → top | right | bottom | left (current case) */
+            /* trick is TRBL : SHORT FORM OF TROUBLE i.e top|right|bottom|left in padding syntax */
+          }
+          .content {
+            /* step 11 : we want content to be little away from the left borders and away from capsules too : give padding*/
+            padding: 4px 13px;
+          }
+          /* step 10: style the p tag in content */
+          .content p {
+            /* ASK DESIGNER ABOUT FONT STYLE AND COLORS CODES AND LINKS ; ELSE YOU PUT YOURSELVES */
+            font-size: 15px; /*adjust as per your wish*/
+            padding: 15px 2px 2px 2px ;
+            /* step 15: to have the paragrpah a bit below the h2 heading give a large top padding */
+            color:gray
+          }
+          .content h2{
+            font-family: "Poppins", sans-serif;
+            font-weight: 300;
+            font-style: normal; 
+          }
+
+          .button{
+            /* step19:make the button class come at centre */
+            text-align: center;
+            padding: 8px 1px 1px 1px; 
+            /* can adjust padding from top if want */
+          }
+          .button button{
+            /* step 20 : now style the content button present inside the div class div.button */
+            border-radius: 20px; /*to make the button curve*/
+            border: none; 
+            /* step 21 : border none done to remove the extra border outside */
+            padding:9px; /*padding done to make the text inside button have spacing/padding from the borders*/
+            font-size: 12px; 
+            /* step 22 :designer will give you size and color dont worry about it much */
+            color: rgb(14,150,234);
+            background-color: rgb(216,236,253);
+            font-weight: bold; /*to look bold*/
+
+            /* step23 : can add cursor pointer to have a new cursor when pointing on the button */
+            cursor: pointer;
+          }
+          /* step 24: can change background color of button when we hover cursor pointer over it */
+          .button button:hover{
+            color:rgb(98, 189, 225);
+            background-color: rgb(170, 232, 255);
+          }
+    </style>
+  </head>
+  <body>
+    <!-- step2 is to make a div with class card by logic -->
+    <div class="card">
+      <!-- step4 : the image liews inside the outer boundary so make a div for image inside the outer div :  always try to have habit to create tags with class in them-->
+      <div class="image">
+        <!-- step5 : insert image from url of google -> open image in new tab and paste here : it will surely overflow ; so we adjust its height keeping it less than the width and height of outer div.card-->
+        <img
+          width="223px"
+          src="https://tse1.mm.bing.net/th/id/OIP.ebGaCGAak6-KeZxUkIwJswHaF0?rs=1&pid=ImgDetMain&o=7&rm=3"
+          alt="image display error"
+        />
+      </div>
+      <!-- step7 : create all other divs inside the main outer card div : so that all content remains inside this card only !! -->
+      <div class="capsules">
+        <!-- step 8: made for the capsule spresent below image : use "span" as they are inline elements -->
+        <span>Nature</span>
+        <span>Lake</span>
+      </div>
+      <!-- step 9: now make for the main content to be written here -->
+      <div class="content">
+        <h2>Lago Di Bries</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium esse voluptates quae fuga!
+        </p>
+      </div>
+      <!-- keep div of button also inside outsid vala card div as we want it to be inside card too -->
+       <!-- step18 : create button -->
+        <div class="button">
+            <button>Read more</button>
+        </div>
+        
+    </div>
+  </body>
+</html>

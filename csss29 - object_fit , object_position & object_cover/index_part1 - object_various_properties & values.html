@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Object fit and Position</title>
+    <!-- Object-fit used to place image in a contianer such that it gets covered in its width OR gets fit in that entire container while maintaining its original aspect ratio entact !! -->
+    <!-- Aspect ratio is the ratio between the width and height of a display, image, or video. -->
+    <style>
+      .container {
+        width: 60vw;
+        height: 80vh;
+        border: 2px solid black;
+        background-color: azure;
+      }
+      img {
+        /* clearly the image will be not fitting in the container initially , so we give width height to the img here : but giving it height and width by ourselves agian and again by hit and trial takes time & may break its initial aspect ration in which it was too : ITS ACTUALLY THE DEFAULT VALUE "FILL" IN OBJECT-FIT : WHICH FILLS THE SPACE GIVEN FOR IMG BUT MAKES IT DISTORTED IMAGED I.E. STRETCHE Dor COMPRESSED , etc !! : we will have to find the original aspect ratio lets say 16:1 and then choose height & width accordingly : very time-consuming work : so we use object-fit property instead !! */
+        width: 321px;
+        height: 300px;
+        object-fit: cover; /*this makes the image to fit in the width,height given here in "img" in such a way that its not stretched or compressed ; but maintains its original aspect-ratio*/
+        /* but obviously while doing so : the image must have been cropped from some places to fit in the width,height we gave here in "img" : but if we want whole image to be displayed in original aspect ratio then we must use "contain" value here */
+
+        object-position: top right; /*this can be used along with "object:cover" to tell that : ok i understand img will be cropped to fit in the told space with original aspect ratio : but when cropped : we mention here that which position we want to be displayed for sure by priority : like here we wanted top right part to be shown compulsorily here*/
+        /* It can also be used like by giving values in : object-position : <distance from left> <distance form top> !! */
+        object-position: 50px 50px;
+        /* the values can be made up|down in "INSPECT" to know about it how it shift more form there !! */
+        /* this makes the image to come in the specified space here in "img" but makes it shift in that space only : 50px from left and 50px from top !!*/
+
+        object-position: 50% 50%;
+        /* done to make it come at exact centre : i.e. 50% from left and 50% from top : at equal distances from both the places here !! */
+        object-position: center center; 
+        /* its same as 50% 50% : just another way of writing it !! */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D"
+        alt=""
+      />
+    </div>
+  </body>
+</html>

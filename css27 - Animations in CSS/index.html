@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transitions</title>
+  <style>
+    .container {
+      background-color: rgb(0, 106, 42);
+      width: 50vw;
+      height: 40vw;
+    }
+
+    .box {
+      background-color: rgb(27, 175, 255);
+      width: 60px;
+      height: 50px; 
+      animation-name: Mera_Animation; /*write name given to animation*/
+      animation-duration: 2s; /*write the duration upto which animation has to be applied*/
+      /* so now on doing reload animation gets applied to translate 100px in 3 seconds and then comes back to initial position !!*/
+      /* ALWAYS WHEN YOU WANT TO KNOW SYNTAX OR MORE , JUST HOVER CURSOR ON "ANIMATION" AND GO TO "MDN - REFERENCE" !! */
+      /* iteration count tells the number of times the animation to be repeated !! */
+      /* animation-iteration-count: 3;  */
+      animation-iteration-count: infinite;
+      /*can be set "infinite" to make it keep on going to do the animation*/
+      animation-delay: 2s; /*same as done in transition , it tells to start the animation after 2sec of reloading the page*/
+      animation-timing-function: cubic-bezier(0, -0.04, 0, 0.98); 
+      /* we have set to this using the inspect button and timing function's purple icon to have a curve which starts slow and fastens at the end : see attached image for it */
+      
+      /*same as done in transitions chapter : we can set using inspect > timing function > purple icon beside it > click and adjust using the two purple dots and see the effect of how transition will work on above moving purple bar : copy that in this timing function here : to apply that here !!*/
+
+      animation-direction: alternate-reverse; /*to change direction of animation : reverse or alternate-reverse , etc : vs code shows options too !!*/
+      animation-play-state: paused; /*this can be used to pause the animation at a particular place : go inspect > and checkbox this at any time : the box will pause there itself and wehn unchecked continues form there !!*/
+
+      /* we can use all these in a single line too : type ani.. > vs code shows topmost option > it tells where to write name or duration or etc.. : fill it : YOU CAN EVEN IGNORE AND NOT WRITE ANYTHING AT PLACE OF PROPERTIES THAT YOU DON'T WANT TO GIVE TO IT THERE !!*/
+      /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+      animation: Mera_Animation ease-in 2s infinite ;/*i didnt wanted to give direction and fill-mode so i just deleted it and dint write anything at place of it */
+      /* also we left place of delay as nothing there : so gave 0 delay howevere you may mention 0s too */
+    }
+    /*we use keyframes to use animations in CSS : and the identifier : can be name of this keyframe which can be anything as per your wish which contains "from" and "to" !! */
+    @keyframes Mera_Animation {
+        from{
+            /* let from be empty for now */
+        }
+        to{
+            transform: translateX(1000px);
+            /* and let we want to apply animation to this transform property here */
+        }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">BOX</div>
+  </div>
+</body>
+</html>

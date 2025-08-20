@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outlines and Shadows</title>
+    
+    <style>
+        .box{
+            border:2px solid black;
+            width:223px;
+            padding:34px;
+            box-shadow: 5px 5px 15px 5px red ; /*can have inset attribute written at last to have the shadow towards the inner side*/
+        }
+        .text{
+            text-shadow: 10px 10px 15px magenta;
+            border: 2px solid black;
+            border-radius: 10px;
+            /* we can make border curvy dircetly and outline follows border i.e. if border is curvy ; outlines becomes curvy too thus automatically */
+
+            outline: 2px dashed green;
+            /* /appears a bit outside border & they are not part of box element so doesnt take space like borders do */ 
+            outline-offset: 5px;
+            /* to maintain the distance of offset from border*/
+            /* you can't do like this with borders ; ther eyou can have margin and padding to increases distances but not like these offset property that outline has*/
+
+            /* you cant chnage width of outlines like we can with borders*/
+        }
+    </style>
+</head>
+<body>
+    <div class="box">I am a box</div>
+    <p class="text"> dolor sit amet consectetur, adipisicing elit. Eligendi dignissimos distinctio quos nobis, non voluptatum officia impedit odit sint optio expedita delectus ab.</p>
+</body>
+</html>

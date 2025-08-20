@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <style>
+        a.harryclass.rohan-class[href]:hover{
+            color:aqua;
+        }
+        /* rule is that : all complex sleectors like these must have no spaces in between them ; like here : (.) is placed before all classes and there is no space between them, later [] also used withourt spaces and :hover also without spaces -- his is syntax to use complex selectors : they must have no extra spaces in between them : else wont work !!*/
+
+        /* It tells that a element i.e its selector for anchor tag having class harryclass and class rohan-class & also : it must have attribute href present in it represented by [] and then :hover is a pseudo class that adds style that when you hover over link, its color changes to aqua !! */
+
+        /* so : TOTAL SPECIFICITY = element selector(1) + class harryclass(10) + class rohan-class(10) + attribute selector[href](10) + pseudo selector(10) = 41*/
+
+        /* ANSWER = 41 specificity */
+
+    </style>
+</head>
+<body>
+    <a class="harryclass rohan-class" href="https://www.leetcode.com">This is a quiz on finding the Specifity value of the given selector !!</a>
+</body>
+</html>

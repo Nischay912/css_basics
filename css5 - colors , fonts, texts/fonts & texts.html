@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fonts, Texts and Colors --testing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&family=Libertinus+Mono&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- the link actually has now both baloo bhai and libertinus mono in it as we have that feature automatically on google fonts that all chosen fonts get imported at once in the page via the link ; so no need for import for baloo bhai alag se OR another link alag se -->
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@400..800&display=swap");
+      h1 {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+
+        font-style: italic; /*for italic*/
+        text-indent: 45px; /*adds indentation to the text by 45 pixels (45px)*/
+      }
+      p{
+        text-align: center; /*to align to a position: choices are given by vs code when typing so no need to worry about that*/
+        font-weight: bold; /*for bold*/
+        text-decoration: underline; /*for underlined*/
+        text-decoration-color: aqua; /*to edit the text decoration i.e underlined used here*/
+        text-decoration-style: dotted;
+        text-decoration-thickness: 5px; /*thickness and style of underline decoration done here*/
+
+      }
+      div {
+        font-family: "Baloo Bhaina 2", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 80;
+        font-style: normal;
+      }
+      span {
+        font-family: "Libertinus Mono", monospace;
+        font-weight: 400;
+        font-style: normal;
+      }
+      article{
+        letter-spacing: 5px; /*to specify space between letters (in px used)*/
+        line-height: 2.6; /*tells the height between two lines*/
+        text-transform: capitalize;
+      }
+      .overflow_condn{
+        border: 2px solid darkmagenta; /*giving border to understand the overflow of texts from it*/
+        width: 100px; /*givig width to fonts that automatically changes border shape too as border is meant to surround the text only.*/
+
+        overflow: hidden; /*must mention inorder to specify that overflowing text out of border should be made hidden or scroll use to make scrolling feature to be added in order to view it*/
+        text-overflow: ellipsis; /*ellipsis to make them dotted the texts that went out & can use clip to completely dissapear the text that went out of border*/
+
+        word-break: break-all; /*if this written then all the words that were going out now instead of going out continues from the next line like apple : "app" in 1st line then "le" starts from the next line , so on..*/
+      }
+
+    </style>
+  </head>
+  <body>
+    <h1>Fonts testing</h1>
+    <h2><p>Another set of fonts</p></h2>
+    <div>I am imported font</div>
+    <span class="class2">i am imported through link from google fonts</span>
+
+    <article class="overflow_condn">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellendus nobis totam quaerat consequatur fugiat voluptatum.</article> <!--used lorem15 here-->
+  </body>
+</html>

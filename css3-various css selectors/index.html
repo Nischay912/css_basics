@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Selectors -- testing</title>
+    <style>
+        .red{ /*class selector*/ 
+            background-color: red;
+        }
+        #green{ /*id selector*/
+            background-color: green;
+        }
+        /* child selector */
+        div>p{ 
+            background-color: brown;
+        }
+        /* descendant selector */
+        div span{
+            background-color: gold;
+        }
+        /* universal selector */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* pseudo selectors */
+        /* 1) To change unvisite dlink's default color */
+        a:link{
+            color: rgb(3, 135, 142);
+        }
+        /* 2) to change visited link's color */
+        a:visited{
+            color:chartreuse
+        }
+        /* 3) to change color of a link while/during clicking on it*/
+        a:active{
+            color:blue
+        }
+        /* 4) to change coolor of links when you hover or bring your cursor on top of links */
+        a:hover{
+            color:darkorange
+        }
+        /* 5) 1st child pseudo selector : applies to the <p> tag which is first child of its parent which can be any tag as its parent, but <p> should be its first child*/
+        p:first-child{
+            color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <div class="red">i am div</div> 
+    <div id="green">
+        i am another div
+        <p>i am direct child p inside div</p>
+        <article>
+            <p>i am not direct child p inside div</p>
+            <span>i am another indirect child inside div</span>
+        </article>
+    </div>
+    <div>
+        <a href="https://leetcode.com">I am leetcode</a> 
+    </div>
+
+    <a href="https://quora.com">I am quora</a>
+
+    <main>
+        <p>i am first child of main</p>
+        <p>i am second child of main</p>
+    </main>
+</body>
+</html>

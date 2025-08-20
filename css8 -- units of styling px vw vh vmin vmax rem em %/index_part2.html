@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part-2</title>
+    <style>
+        .b1{
+            box-sizing: border-box;
+            width: 80vw; 
+            border:3px solid black;
+            background-color: aqua;
+            margin: auto; 
+            font-size : 18px; /*its 16px by default if not specified*/
+        }
+        .b1 p{ /*for p present inside b1 class*/
+            font-size: 2em; /*font-size is an inherited property so if nothing was mentioned ; it would be in 18px only like its parent b1; but due to 1.2em ; it makes it 2 times the font size of parent it inherited i.e 36px it becomes font size of p now */
+            /* if 18px was not mentioned above this p would now be in 32px as by default the size of font is 16px that would then be inherited so becomes its 2 times due to 2em ; can be made 1.5em, 2.6em, etc . too upon your choice */
+        }
+        /* YOU CAN VERIFY THESE BY GOING TO INSPECT -> COMPUTED -> FONT SIZE TO CROSS VERIFY !! */
+
+        /* HTML ELEMENT HERE IS CALLED THE ROOT ELEMENT  : its element not class , so dont put (.) before it*/
+        html{
+            font-size: 12px; /*earlier by default the size of font in html page is 16px; but now we made the default font size of page to 12px ; now if 2em applied above without having 18px in b1; then p would get 2 times of 12 px i.e 24px now and not 32 px as 16px default value now has been changed to 12px*/
+        }
+        .b2 p{
+            font-size: 2rem; /*it becomes 2 times the size of the root element (re) i.e the html {} styling's current font size: if we didnt have html style above , font size was 16px by default so would become 32px ; its 12px now so 2 times of it : becomes 24px now*/
+        }
+    </style>
+    <!-- FONT SIZE PROPERTY IS AN INHERITED PROPERTY THROUGHOUT , SO IF WE DIDNT HAVE 18PX IN B1, IT WOULD HAVE GOT 12PX FORM DEFAULT HTML THAT WE HAD SET; IF WE HAD NOT SET IT WOULD HAVE GOT 1PX WHICH IS DEFAULT VALUE: so its inherited from html to head to title to body and to div to p and so ono... : ITS AN INHERITED PROPERTY !!-->
+</head>
+<body>
+    <div class="b1">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus, aut est. Optio temporibus, quasi expedita ab fugiat magnam dolorem fuga nihil doloremque suscipit?
+        </p>
+    </div>
+    <div class="b2">
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus impedit odit, optio amet placeat, exercitationem praesentium consectetur sequi veniam commodi dolorum libero recusandae!
+        </p>
+    </div>
+</body>
+</html>

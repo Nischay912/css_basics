@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 2px solid maroon;
+            display: grid;
+            width: 80vw;
+            height: 100vh;
+            grid-template-columns: repeat(4 , 80px);
+            grid-template-rows: repeat(2 , 80px); /*DONE TO BRING THE ROWS CLOSER too : So , we can use this on rows too, to have two rows only now of given space size in pixels*/
+
+            align-items: center;
+            row-gap: 10px;
+            column-gap: 44px;
+
+            /* REMEMBER THAT ALWAYS USE JUSTIFY/ALIGN-CONTENT WHEN YOU HAVE TO PLACE THE WHOLE GRID STRUCTURE W.R.T CONTAINER WHICH IS LARGER THAN IT ; WHEREAS WE USE JUSTIFY/ALIGN-ITEMS WHEN WE HAVE TO PLACE EACH ITEM INDIVIDUALLY IN THEIR INDIVIDUAL GRID CELLS  EACH !!*/
+
+            /* WHEN CONTAINER IS LARGE AS COMPARED TO ENTIRE GRID THEN WE CAN USE JUSTIFY AND ALIGN FOR "CONTENT" !!*/
+
+            /* used to align in horizontal direction at start, end ,etc.. */
+            justify-content: center;
+
+            /* used to aliign in vertical direction at start, end ,etc.. */
+            align-content: start;
+        }
+        .item {
+            border: 3px solid purple;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

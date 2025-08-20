@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables in CSS</title>
+    <style>
+
+        /* WE DECLARE CSS VARIABLE INSIDE THIS STYLE TAG OBVIOUSLY AS ITS VARIABLES OF CSS NOT OF HTML */
+
+        /* :root is always a GLOBAL VARIABLE : applicable throughout everywhere in the webpage*/
+        /* ADVANTAGE IS THAT JUST BY CHANGING COLOR HERE ; VARIOUS PLACES WHERE THIS VARIABLE WAS USED ; THERE THE COLOR CAN BE CHANGED DIRECTLY !!*/
+        :root{
+            /* USED GENERALLY TO SET A COLOR THEME IN A WEBSITE , THOSE COLORS CAN BE USED AT MULITPLE PLACES USING "VAR" KEYWORD & IF YOU WANT TO CHANGE THE THEME JUST CHANGE AT ONE PLACE IN THE VARIABLE DEFINITION & IT WILL CHANGE EVERYWHERE EASILY : THATS THE ADVANTAGE OF THESE VARIABLES IN CSS WHILE MAKING LARGER AND LONGER WEBSITES ESPECIALLY !! */
+            --color1:rgb(37, 37, 255);
+            --color2:rgb(121, 121, 255);
+            /* variables can store other values other than colors too */
+            --defpad:8px; 
+            --defopa:0.5;
+        }
+
+        *{ 
+            /* done usually to keep them intact on leftmost side all without margins and all */
+            margin: 0;
+            padding: 0;
+        }
+        .navbar{
+            background-color: rgb(28, 135, 28);
+            /* USING THE GLOBAL VARIABLE HERE USING KEYWORD "var" */
+            background-color: var(--color3,magenta);
+            /* MAGENTA IS THE FALLBACK VARIABLE HERE , THAT IS USED AS THE COLOR IF THE COLOR3 VARIABLE WRITTEN , DOES NOT EXISTS !! */
+        }
+        .container{
+            background-color: rgb(132, 241, 132);
+        }
+         ul{
+            display: flex; 
+            /* done to make all the elements in/of a list to come in the same horizontal line*/
+        }
+        ul li{ /*selects the li present in ul*/
+            list-style: none;
+            padding:var(--defpad); 
+            /* giving padding to the list items in the ul list */
+            border: 5px solid var(--color2);
+            /* variables can be used on borders too using this "var" keyword */
+            opacity:var(--defopa); /*opacity controls transparency : values 0 to 1 ; 0:fully transparent & completely invisible|1:fully opaque & completely visible*/
+        }
+        ul li:first-child{ 
+            /* this selects li from ul which is the 1st child of its parent*/
+            --color1:aqua;
+            background-color: var(--color1);
+            /* WE THUS OVERRIDE THE GLOBAL VARIBALE TO ITS LOCAL VARIABLE THAT CAN BE USED FOR THIS FIRST CHILD OF UL only, BUT EVERYWHERE IN THIS WEBPAGE */
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contacts</li>
+        </ul>
+    </div>
+    <div class="container">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente labore sit magnam quod aperiam, non ipsam vel, doloremque culpa quae ipsum quos id distinctio? Soluta magni cumque possimus ullam at, aliquam omnis iusto rerum id saepe quas commodi exercitationem molestiae repellendus eligendi. Aspernatur, doloribus veniam!</div>
+</body>
+</html>

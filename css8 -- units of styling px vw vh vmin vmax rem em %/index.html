@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sizing units -- Testing</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .b1{
+            border: 3px solid black;
+            width: 233px;
+            background-color: aqua;
+        }
+        .b2{
+            box-sizing: border-box; /*this is put in order to remove extra spaces due to border and padding ; and include all in the 2048 px mentioned ; else some extra space will come and we will see a scroll bar ; its because my pc is 2k resoltuion i.e 2048 px so i have set width to 2048px and it should fit completely in it without any scroll bar */
+            border: 3px solid black;
+            width: 2048px;
+            background-color: aqua;
+        }
+        .b3{
+            box-sizing: border-box; /*needed with vw also for same reason as above*/
+            border: 3px solid black;
+            width: 100vw; /*100% viewport width : used to prevent coming of scroll bar in various devices ; as user's pc or mobile may be smaller resolution than developer; so may cause abnormal view of website ; so 100vw preferred*/
+            background-color: aqua;
+        }
+        .b4{
+            box-sizing: border-box;
+            width: 80vw; /*80% view */
+            border:3px solid black;
+            background-color: aqua;
+            margin: auto; /*used to bring margin from left and right automatically and make it aligned to centre automatically*/
+            /* NOTE THAT WIDTH & MARGIN AUTO CAN BE APPLIED ON BLOCK-LEVEL-ELEMENTS ONLY ; IT WONT WORK ON INLINE ELEMENTS LIKE : SPAN TAG , ETC. */
+        }
+        .b5{
+            box-sizing: border-box;
+            width: 80vw; /*80% view */
+            border:3px solid black;
+            background-color: aqua;
+            margin: 23px auto; /*23px is vertical margin from top and bottom 25px amrgin each & auto is for that left right se automatic margin comes to align it at centre from left and right*/
+        }
+        .b6{
+            box-sizing: border-box;
+            width: 80vw; /*80% view */
+            height: 10vh; 
+            border:3px solid black;
+            background-color: aqua;
+            margin: 23px auto;
+        }
+        /* So, these b6 and b7 takes 10 % and 80% of the height of viewport of any device webpage opens in.. you can verify by going to responsive device emulation and scrolling up and down to see the look of page in variouis devices or based on your adjusted screen size ; it auto adjusts and always takes 10 and 80% of whatever the current viewport's size is !! */
+        .b7{
+            box-sizing: border-box;
+            width: 80vw; /*80% view */
+            height: 80vh;
+            border:3px solid black;
+            background-color: aqua;
+            margin: 23px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="b1">
+        This is a box1
+    </div>
+    <br>
+    <div class="b2">
+        This is a box2
+    </div>
+    <br>
+    <div class="b3">
+        This is a box3
+    </div>
+    <br>
+    <div class="b4">
+        This is a box4
+    </div>
+    <br>
+    <div class="b5">
+        This is a box5
+    </div>
+    <br>
+    <div class="b6">
+        This is a box6
+    </div>
+    <br>
+    <div class="b7">
+        This is a box7
+    </div>
+</body>
+</html>

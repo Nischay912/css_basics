@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow properties</title>
+    <style>
+        .box1{
+            border: 2px solid black;
+            width:10vw; /*10% of viewport width i.e device's screen width given */
+            height:10vh; /*same as vw vh for height now here*/
+
+            /* to handle overflow, we can add a scroll bar */
+            overflow: scroll;
+        }
+        .box2{
+            border:2px solid black;
+            width:10vw;
+            height: 10vh;
+            overflow: auto; /*it adds a scroll bar only if overflow is there ; els eno scroll bar there ; whereas overflow: scroll adds a scroll bar in horizontal and vertical scrollbars even if there is no overflow still thos scrollbar will appear on the sides if you used overflow : scroll ; BUT : not in the case of overflow:auto done here !! */
+        }
+        .box3{
+            border:2px solid black;
+            width:10vw;
+            height: 40vh;
+            /* now using whitespace nowrap along with scrollbar make sonly a horizontal scrollbar to appear; making no texts to fall belwo but all lies on a single horizontal line now !! */
+            white-space: nowrap;
+            overflow: scroll; 
+        }
+        .box4{
+            border:2px solid black;
+            width:10vw;
+            height: 10vh;
+            overflow: hidden; 
+            /*its necessarry as work of text overflow us to hide overflown text by "...." so must be hidden not scroll in overflow property here */
+            white-space: nowrap; 
+            /* its necesaary as ellipsis occur only when text tries to overflow horizontally and when overflows thus shoud be replaced by ellipsis i.e "..." so nowrap also is mandatory in order to use ellipsis */
+
+            /* NOW THIS WILL WORK !! */
+            text-overflow: ellipsis;
+        }
+        
+        .box5{
+            border:2px solid black;
+            width:10vw;
+            height: 10vh;
+            overflow:clip; 
+            /* it clips the text inside the given height and width of the text-area */
+        }
+        .box6{
+            border:2px solid black;
+            width:10vw;
+            height: 10vh;
+            /* manually we can make horizontally all horizontal overflowing content as hidden and vertically overflowing as scroll too OR can even make both direction's overflown content hidden too & SO ON .... */
+            overflow-x: hidden;
+            overflow-y: scroll;
+        }
+        .box7{
+            border:2px solid black;
+            width:10vw;
+            height: 10vh;
+            /* instead of using x and y seperately we can do like :- */
+            overflow: hidden scroll; 
+            /* left side is for x and right side for y */
+        }
+        /* PREFER AND TRY USING "AUTO" MOSTLY/ALWAYS A S IT PUTS SCROLL BAR ONLY IF NEEDED WHICH MAKES THING GENRAL AND LOGICAL8!! */
+    </style>
+</head>
+<body>
+    <div class="box1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box5">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box6">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+
+    <div class="box7">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est voluptate earum eius perspiciatis, dicta placeat maiores consequuntur voluptatem asperiores impedit nesciunt amet laboriosam autem provident cum exercitationem id! Similique omnis minima rem, maxime voluptatibus quidem, consequatur cumque ea repudiandae, facilis doloribus. Dolorem officia molestias repellendus.</div>
+</body>
+</html>

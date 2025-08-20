@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complex_selector specificity</title>
+    <style>
+        div.c1{ /*selector for div elements that have class as c1*/
+            color:red;
+        }
+        c2{
+            color:green;
+        }
+        /* even though c2 class was below in position , but c1 is given priority as specificity value there was h1 elemnt ka (1) and c1 class selector ka (10) i.e. 11 ; so 11 > 10 which is normal 10 points for a class selector ; so 11 is greater so its more specific*/
+    </style>
+</head>
+<body>
+    <div class="c1 c2">complex selector example</div>
+</body>
+</html>

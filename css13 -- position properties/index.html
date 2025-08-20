@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position-Property</title>
+    <style>
+        *{ /*always try to do this using universal selector so that it gets applied to all*/
+            margin: 0;
+            padding: 0;
+        }
+        .box{ /*commmon styling to all as they all belong to the common "box" class */
+        /* we prefer keeping box1 ,2 ,3 ... below to make it more important based on specificity rules learnt earlier */
+            border: 2px solid black;
+            height:134px;
+            width:80vw;
+            margin:3px;
+            padding:3px;
+        }
+        /* Position is static by default of all block elemnets : i.e they appear in the order they were written ; we "can't" applyu top bottom left right z index , etc..properties on it if it is static */
+        .box1{
+            position: relative; /*position must be made something other than its default value : static in order to use z-index and other position properties*/
+            background-color: aqua;
+            z-index:1; /*if its value is >0 than the magenta box ; then it will be over the magenta box else vice-versa*/
+        }
+        .box2{
+            background-color: magenta;
+            position: relative; /*position must be changed from static in order to mov it in any direction*/
+            top:-70px; /*moves it 70px from the top towards bottom side : if values put in -ve then moves in opposite direction*/
+            left:50px; /*same here it tells 50px away from left side i.e towards right side it moved*/
+
+            /* RECOMMNEDED TO USE INSPECT TO MOVE THEM EASILY USING UP/DOWN ARROW KEYS THERE ON TOP AND LEFT VALUES IN ORDER TO ADJUST VALUES FASTER & LATER COPY THE CODE HERE !! */
+            
+        }
+        .box3{
+            background-color: purple;
+        }
+        .box4{
+            background-color: orangered;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+    </div>
+</body>
+</html>

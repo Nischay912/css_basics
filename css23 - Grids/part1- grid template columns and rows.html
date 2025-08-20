@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <!-- They are used to make layouts in HTML that actually resembles/looks like a GRID !! -->
+     <style>
+        .container{
+            border: 3px solid maroon;
+            display: grid;
+
+            /* WE CAN ALSO LEAVE IT TO HAVE ONLY TEMPLATE ROWS & BROWSER BY ITSELF GIVE COLUMNS TO IT & VICE-VERSA ; SO YOU JUST HAVE TO MENTION ANY ONE OF THEM ; NOT NECESSARY TO AHVE BOTH OF THEM UNLESS YOU WANT TO SPECIFIY MANUALLY PIXELS FOR BOTH ROWS AND COLUMNS PRESENT IN THE GRID !! */
+
+            /* unlike flexbox : it doesnt get aligned horizontally and all ; but when you go to inspect > and check it > you can see them as grid with rows for each of the box , but no columns currently */
+
+            /* SO, WE HAVE 2 COLUMNS OF THESE SPACE */
+            grid-template-columns: 120px 100px;
+            /* tells that we want two columns ; one of 120px other of 100px */
+
+            /* you can click the "grid" button there in inspect > body > container : to have the rows and columns numbered too !! */
+
+            /* special about grid is that : we can place any item anywhere within that grid !! */
+
+            /* SO, WE HAVE 3 ROWS OF THESE SPACE */
+            grid-template-rows: 100px 100px 100px;
+            /* so now it means that we have three rows and each take 100px space each : can do INSPECT to see line numbers of grid*/
+        }
+        .item{
+            border: 2px solid purple;
+            /* we can have exact 120px height width for items to completely fit in the 120px columns made above and so on.. : since its 60px currently ; thats why the columns are looking a bit apart ; also we see in "inspect" that the 2nd column number starts from 2-4 vala column only , hence verifies that there are 2 columns only here !! */
+            height: 60px;
+            width: 60px;
+        }
+     </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

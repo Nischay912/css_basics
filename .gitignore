@@ -1,0 +1,26 @@
+# Ignore all executable files
+*.exe
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Node.js (if you later use npm/yarn)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (keep secrets out of GitHub)
+.env
+.env.local
+.env.*.local
+
+# Build/Output folders
+dist/
+build/
+out/

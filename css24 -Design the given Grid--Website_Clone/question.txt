@@ -1,0 +1,3 @@
+We have to desgign the layout and body of the attached website's webpage using "GRIDS" !!
+
+We also have to make sure that each button when clicked should be served by our local personal pc/computer and download it : to achieve it you can download all these files in your pc and save that ".exe" file in your same vs code folder and attach that link to that button there !!

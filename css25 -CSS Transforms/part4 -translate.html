@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .container {
+            border: 3px solid magenta;
+            color: white;
+            width: 80vw;
+            height: 80vh;
+            display: flex;
+
+        }
+
+        .box {
+            border: 3px solid rgb(93, 0, 255);
+            background-color: rgb(26, 122, 149);
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* WE CAN USE "-" SIGN WITH THESE TO TRANSLATE THEM IN -VE X AND Y AXIS DIRECTIONS */
+            /* to translate along x-direction by 45px */
+            transform: translateX(45px);
+            /* to translate along y-direction by 45px */
+            transform: translateY(45px);
+            /* to translate the box along x-axis by 50% of its width space */
+            transform: translateX(50%);
+            /* to translate the box along y-axis by 50% of its width space */
+            transform: translateX(50%);
+            /* to translate the box along x-axis by 100% of its width space : IT MEANS THAT JITNA WIDTH KA BOX THA : WE TRANSLATE BY HIS WHOLE WIDTH ALONG X*/
+            transform: translateX(100%);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

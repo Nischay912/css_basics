@@ -1,0 +1,46 @@
+"FLEX-DIRECTION & FLEX-AXIS"
+
+The direction in which the items are lying is called the "Main-Axis" & the direction in which the items are not lying i.e. perpendicular to the direction of main axis lies the "Cross-axis".
+------------------------------------------------------------------------------------
+The main and cross axis can be interchanged if we change the flex-direction from row to column.
+------------------------------------------------------------------------------------
+In Flexbox:
+
+1. justify-content → Main Axis
+
+It aligns items along the main axis (the direction in which the flex items flow).
+
+If flex-direction: row (default), main axis is horizontal → justify-content aligns items horizontally.
+
+If flex-direction: column, main axis is vertical → justify-content aligns items vertically.
+------------------------------------------------------------------------------------
+BY DEFAULT : FLEX-DIRECTION : IS ALWAYS "ROW" !!
+------------------------------------------------------------------------------------
+In justify content :
+flex-start (default): items start at the beginning of the main axis.
+
+center: items are centered along the main axis.
+
+space-between, space-around, space-evenly: adds spacing between items.
+------------------------------------------------------------------------------------
+2. align-items → Cross Axis
+
+It aligns items along the cross axis (perpendicular to the main axis).
+
+If flex-direction: row, cross axis is vertical → align-items aligns items vertically.
+
+If flex-direction: column, cross axis is horizontal → align-items aligns items horizontally.
+------------------------------------------------------------------------------------
+In align items :
+stretch (default): items stretch to fill the container.
+
+center: items are centered along the cross axis.
+
+flex-start, flex-end: aligns items at the start or end of the cross axis.
+------------------------------------------------------------------------------------
+As told in the attached images also : the value given to justify-content OR align-items : i.e main-start is the beginning position of main-axis and ending poistion is main-end ; similarly w.r.t cross-axis we have cross-start and cross-end.
+------------------------------------------------------------------------------------
+Then : main-size refers to the length from main-start till the main-end & similarly cross-size refers to the length from cross-start till the cross-end.
+------------------------------------------------------------------------------------
+IN THE DIAGRAM OF CROSS-START/END & MAIN-START/END : THE IMAGE IS FOR FLEX-DIRCETION :ROW , BUT IT CAN similarly BE IMAGINED AND UNDERSTOOD FOR ROW TOO EASILY !!
+------------------------------------------------------------------------------------

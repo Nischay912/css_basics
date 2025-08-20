@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Filters</title>
+    <!-- blur:
+Makes the element look blurry.
+→ Increasing blur makes it more out of focus.
+→ Decreasing makes it sharper (default is no blur).
+
+brightness:
+Controls how light or dark the element looks.
+→ Increasing makes it brighter.
+→ Decreasing makes it darker.
+
+contrast:
+Adjusts the difference between light and dark areas.
+→ Increasing makes lights lighter and darks darker (more vivid).
+→ Decreasing makes the image look flatter or faded.
+
+grayscale:
+Converts colors to shades of gray.
+→ Increasing removes color.
+→ Decreasing keeps more of the original color.
+
+sepia:
+Applies a brownish, old-photo effect.
+→ Increasing adds more sepia tone.
+→ Decreasing keeps the original colors.
+
+invert:
+Inverts the colors of the element, turning light colors to dark and vice versa.
+→ Increasing fully inverts the colors.
+→ Decreasing restores the original colors (default).
+
+opacity:
+Controls how transparent the element is.
+→ Increasing makes it more visible (less transparent).
+→ Decreasing makes it more see-through. -->
+    <style>
+      /* YOU CAN GO ON MDR REFERENEC WEBSITE TOO TO LEARN MORE ABOUT THE SYNTAX OF "FILTERS" AND ALL OTHER TYPES OF FILTERS TOO , BY HOVERING OVER THE "FILTER" ATTRIBUTE HERE IN VS-CODE > THEN , CLICK ON MDR-REFERNEC THERE : TO GO TO THE WEBSITE AND EXPLORE SYNTAX AND USAGE OF MOR EOF SUCH FILTERS USE DIN CSS ; MOST USED FILTERS HOWEVER HAS ALREADY BEEN TOLD HERE !! */
+      .img1 {
+        filter: blur(5px);
+        /* used to blur the image (by increasing/decreasing the number of pixels) */
+        filter: brightness(138%);
+        /* starts from default value 100% and can increase/decrease to increase/decrease the brightness of the image !! */
+      }
+      .img2 {
+        filter: contrast(149%);
+        /* here also default value is 100% ; can increase/decrease it too here !! */
+        filter: sepia(110%); /*to give some old-style effect to the image !!*/
+      }
+      .img3 {
+        filter: grayscale(130%); /*0% : colored ; 100% : black & white*/
+
+
+        /*16px (horizontal offset): The shadow will be shifted 16px to the right of the element.
+
+          16px (vertical offset): The shadow will be shifted 16px downwards.
+
+          20px (blur radius): The shadow will be blurred by 20px, making it softer.
+
+          red: The color of the shadow is red.*/
+
+        filter: drop-shadow(16px 16px 20px red) invert(75%);
+        /* multiple properties can be applied too seperated by spaces in between for all of them to apply together on the image !! */
+      }
+      .img4{
+        filter:opacity(0.65); /*lies between 0 and 1 : 0 for fully transparent/invisible & 1 for fully opaque/fully visible ; increasing makes more visible ; decreasing increases transparency and it becomes less visible */
+      }
+      /* SO, MORE SUCH MANY FILTERS ARE AVIALBLE WITH THEIR SYNTAX ON MDR-REFERENCE : you can visit it by : BY HOVERING OVER THE "FILTER" ATTRIBUTE HERE IN VS-CODE > THEN , CLICK ON MDR-REFERNEC THERE : TO GO TO THE WEBSITE AND EXPLORE SYNTAX AND USAGE OF MOR EOF SUCH FILTERS USE DIN CSS ; MOST USED FILTERS HOWEVER HAS ALREADY BEEN TOLD HERE*/
+
+    </style>
+  </head>
+  <body>
+    <!-- these are inline elements , so they comes in a single horizontal line on webpage !! -->
+    <img
+      width="300px"
+      class="img1"
+      src="https://cdn.britannica.com/54/256354-050-C19887AD/bollywood-actor-salman-khan-at-nika-mukesh-ambani-cultural-center-nmacc-mumbai-india.jpg"
+      alt=""
+    />
+    <img
+      width="300px"
+      class="img2"
+      src="https://wallpapers.com/images/file/akshay-kumar-background-aesl1amowdjzo1l5.jpg"
+      alt=""
+    />
+    <img
+      width="300px"
+      class="img3"
+      src="https://tse2.mm.bing.net/th/id/OIP.Sq0Q4s-BAy0dW9GeZOcDjgHaLH?rs=1&pid=ImgDetMain&o=7&rm=3"
+      alt=""
+    />
+    <img
+      width="300px"
+      class="img4"
+      src="https://imgv3.fotor.com/images/videoImage/wonderland-girl-generated-by-Fotor-ai-art-generator.jpg"
+      alt=""
+    />
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display_Properties</title>
+    <style>
+        div{
+            border: 2px solid black;
+        }
+        div.c1{
+            display: inline; /*this makes them displayed as inline i.e one after the other in same line just like inline elements ; the next div now doesnt goes to new line & span toh obviously comes one after the other only, so comes like that there !!*/
+        }
+        span.c1{
+            color:magenta;
+        }
+        div.c3{
+            display: inline;
+            width:35px
+        }
+    </style>
+</head>
+<body>
+    <!-- block level elements take whole horizonal line for them & even their box takes that whole horizontal space-->
+    <div>i am block element 1</div> <!--if we add class c1 here too , these also becomes inline due to the inline property mentioned in the class c1 there -->
+    <div>i am block element 2</div>
+    <!-- inline elements comes one after the other in same line ; they take only the space required for them; no extra space taken by them in the same horizontal line -->
+    <span>i am inline element </span>
+    <span>number 1</span>
+    <p></p>
+
+    <div class="c1">i am another block element 1</div>
+    <div class="c1">i am another block element 2</div>
+    <span class="c1">i am another span element </span>
+    <span class="c1">number 2</span>
+    <p></p>
+</body>
+</html>

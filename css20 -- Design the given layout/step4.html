@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            position: sticky;
+            top:0;
+        }
+        main {
+            background-color: black;
+            color: white;
+            padding: 50px;
+            /* done to remove the extra margin coming from main as we gave color black to main so we do padding in it so that its content goes more towards the inner side : NOW YOU CAN ADJUST THE MARGIN OF TEXTBOX TOO AS MUCH YOU WANT FORM TOP-BOTTOM  */
+        }
+        nav {
+            background-color: rgb(255, 134, 247);
+            height: 150px;
+            /* PUTTING THESE HERE WON'T MAKE IT STICKY NAVBAR AS WE HAVE A HEADER TAG AS PARENT TOO; SO SHOULD MAKE IT RATHER ; IF HEADER WAS NOT THERE WE COULD HAVE MADE NAV AS DIRECTLY STICKY */
+            /* position: sticky;
+            top:0; */
+        }
+        .container {
+            background-color: green;
+            margin: 12px 34px 0 34px;
+            display: flex;
+        }
+        .box1 {
+            background-color: rgb(251, 133, 133);
+            height: 700px;
+            width: 45%;
+            margin: 80px 80px;
+        }
+        .box2 {
+            background-color: rgb(72, 115, 255);
+            height: 700px;
+            width: 45%;
+            margin: 80px 80px;
+        }
+        footer {
+            background-color: rgb(188, 187, 187);
+            height: 90px;
+        }
+        .textbox { 
+            /* all things adjusted to make look similar to the layout */
+            padding: 80px;
+            border: 4px solid white;
+            border-radius: 54px;
+            font-size: 45px;
+            text-align: center;
+            margin: 30px 100px 100px 100px; 
+            /* gave low margin from top as per the layout image given to us */
+        }
+    </style>
+</head>
+<body>
+    <header><nav></nav></header>
+    <main>
+        <div class="container">
+            <div class="box1"></div>
+            <div class="box2"></div>
+        </div>
+        <div class="textbox">
+            <p>Welcome to Sigma Web Development Express</p>
+        </div>
+    </main>
+    <footer></footer>
+</body>
+</html>

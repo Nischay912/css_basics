@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transitions</title>
+    <style>
+      .container {
+        background-color: rgb(0, 106, 42);
+        width: 50vw;
+        height: 40vw;
+      }
+
+      .box {
+        background-color: rgb(27, 175, 255);
+        width: 60px;
+        height: 50px;
+        /* can add multiple animations seperated by (,) : so both happens simultaneously*/
+        animation: animation1 ease-in 2s 1 3s forwards,
+          animation2 ease-in 2s 1 3s;
+        /*Timeline:
+            3s delay: The box remains in its initial state (blue) for 3 seconds.
+
+            0 to 2s: The background color changes from red to yellow, and the box moves 1000px to the right.
+
+            At 1s (50% mark): The box rotates 180 degrees.
+
+            After 2s: The box reaches its final position (yellow background, moved 1000px, rotated 180 degrees), and the animation holds that state.*/
+      }
+
+      @keyframes animation1 {
+        from {
+          background-color: red;
+        }
+        to {
+          background-color: yellow;
+          transform: translateX(1000px);
+        }
+      }
+      /* can define multiple animations like these */
+      @keyframes animation2 {
+        /*thi syntax tells what to do after/when x% completion of the animation is done !! */
+        /* 20% {
+          transform: rotate(90deg);
+        }
+        60% {
+          transform: rotate(180deg);
+        }
+        100% {
+          transform: rotate(270deg); 
+        }*/
+        
+          50%{
+            transform:rotate(180deg);
+          }
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">BOX</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        .container { 
+            border: 2px solid orangered;
+            display: flex;
+        }
+        .item {
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+            color: white;
+        }
+        /* SO, FLEXSHRINK IS USED TO SHRINK THE SIZE OF ITEMS WHEN NEEDED/NECESSARY i.e WHEN DEVICE SCREEN SIZE IS REDUCED : TESTED USING INSPE T WHERE WE REDUCE SCREEN SIZE TI CHECK BY SCROLLING FORM BOTH LEFT AND RIGHT SIDEBAR TO REDUCE THE SIZE OF THE SCREEN THERE !! */
+        .item-1{
+            flex-shrink: 2;
+            /* it makes item-1 to shrink 2x times : (double speed se shrinks than others): the others when we reduce the size of device from INSPECT by scrolling from both left and right inwards there !! */
+            /* others will also shrink obviously as the device screen size decreases but this will shrink 2x more than them !! */
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item item-1">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>

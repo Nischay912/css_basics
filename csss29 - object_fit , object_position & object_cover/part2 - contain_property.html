@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Object fit and Position</title>
+    <!-- Object-fit used to place image in a contianer such that it gets covered in its width OR gets fit in that entire container while maintaining its original aspect ratio entact !! -->
+     <!-- Aspect ratio is the ratio between the width and height of a display, image, or video. -->
+    <style>
+        .container{
+            width:60vw;
+            height: 80vh;
+            border: 2px solid black;
+            background-color: azure;
+        }
+        img{
+            width:321px;
+            height: 300px;
+
+            object-fit: contain; /*now whole img without being cropped & in orginal aspect ratio gets displayed but not in exact the img width specified for img : which is obvious as agar hona hi hota utna width height mein to phele hi ho jata so takes space accoridngly to fit in original aspect ratio there !!*/
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D" alt="">
+    </div>
+</body>
+</html>

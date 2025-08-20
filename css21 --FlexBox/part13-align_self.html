@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlexBox in CSS</title>
+    <style>
+      .container {
+        border: 2px solid orangered;
+        display: flex;
+        height: 80vh; /*set to 80% of the screen's view height/screen's viewport height : (vh)*/
+        align-items: center;
+      }
+      .item {
+        height: 62px;
+        width: 62px;
+        background-color: purple;
+        margin: 5px;
+        border: 5px solid black;
+        color: white;
+      }
+      /* SO, ITS USED TO ALIGN A SINGLE ITEM ONLY AWAY FROM THE ALIGNMENT OF OTHER ITEMS : YOU CAN HAVE OTHER VALUES OF IT TOO : YOU CAN SEE AND USE THEM USING "INSPECT" WHERE YOU CAN GO LIKE : inspect > align-self > flex-end ko double tap > backspace to delete it > up|down arrow keys to see results for various values there > copy the value you want finally in source code here : to make the changes permanent as we know inspect only make temporary changes which vanishes on reloading the webpage : so must be save dhere in order to keep/have the changes permanenet !!*/
+
+      /* aligns item1 at flex-end */
+      .item-1 {
+        align-self:flex-end;
+      }
+      /* aligns item2 at flex-start */
+      .item-2 {
+        align-self:flex-start;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="item item-1"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item item-2"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multicolored Navbar using CSS Variables</title>
+    <!-- YOU CAN MULTIPLE STYLE TAGS IN SAME HTML FILE REMEMBER THIS !!😁 -->
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap");
+    </style>
+    <style>
+        /* You can use any themed navbar for the website now : just remove comment from whatever you want and comment the themes to remove for now!! */
+
+        /* PURPLE THEMED WEBSITE*/ 
+          /* :root {
+            --textcolor: rgb(255, 255, 255);
+            --navbarcolor: rgb(143, 6, 255);
+            --bgcolor:rgb(230, 184, 255);
+          } */
+          /* GREEN THEMED WEBSITE*/ 
+          /* :root {
+            --textcolor: rgb(255, 255, 255);
+            --navbarcolor: rgb(19, 249, 38);
+            --bgcolor:rgb(165, 255, 168);
+          } */
+          /* RED THEMED WEBSITE*/
+          :root {
+            --textcolor: rgb(255, 255, 255);
+            --navbarcolor: rgb(255, 55, 55);
+            --bgcolor:rgb(254, 125, 125);
+          }
+          /* BLUE THEMED WEBSITE*/ 
+          /*:root {
+            --textcolor: rgb(255, 255, 255);
+            --navbarcolor: rgb(20, 31, 254);
+            --bgcolor:rgb(145, 145, 255);
+          }*/
+          * {
+            margin: 0;
+            padding: 0;
+          }
+          ul {
+            display: flex;
+            /* to appear in the same line rather than being display one below the other */
+            /* INSTEAD OF THI SYOU CAN ALSO DO DISPLAY:INLINE IN THE UL LI{} ITSELF TOO FOR THE SAME BEHAVIOUR : REMEMBER THIS !! */
+          }
+          body{
+            background-color: var(--bgcolor);
+          }
+          .navbar {
+            background-color: var(--navbarcolor);
+            height: 53px;
+          }
+          ul li {
+            list-style: none;
+            /* remove the bullets from list and adjust padding and margin to look seperated neatly from each other */
+            padding: 23px;
+            font-weight: bolder;
+            color: var(--textcolor);
+            font-family: "Libertinus Mono", monospace;
+            font-weight: 400;
+            font-style: normal;
+          }
+          ul li a{ /*to style the a tag present inside li which is inside ul*/
+            color: var(--textcolor); /*must be done for a tag now too as if a tag was not there it was fine ; but since a tag has come now : we need to add color to it else it will appear in color of a normal link button which is blue as you see usually by default !!*/
+            text-decoration: none; /*used to remove the underline present below anchor tags : they still however behaves like anchor tag link only ; just their decoration has changed now */
+          }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+        <!-- YOU CAN ADD LOGO TO THE NAVBAR TOO USING A DIV TAG FOLLOWED BY IMG : YOU CAN TRY OR WE WILLL LEARN MORE ON HOW TO CREATE A NAVBAR MORE CREATIVELY IN THE UPCOMING VIDEO CLASSES TOO : SO, CAN REFER THERE FOR BETTER WAY TO CREATE A NAVBAR FOR A WEBSITE !! -->
+      <ul> 
+        <!-- WE CAN PUT / IN ANCHOR TAGS FOR DEFAULT VALUE IF WE JUST HAVE TO TEST IT WITH NO REAL/ACTUAL LINKS IN IT !! -->
+        <li><a href="/">Home</a></li>
+        <li><a href="/">About</a></li>
+        <li><a href="/">Contacts</a></li>
+      </ul>
+    </div>
+  </body>
+</html>

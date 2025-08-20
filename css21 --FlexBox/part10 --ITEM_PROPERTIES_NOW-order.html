@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        .container {
+            border: 2px solid orangered;
+            height: 80vh;
+            align-items: center;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: center;
+        }
+        /* SO, THE PREVIOUS CONTAINER PROPERTIES CAN BE WRITTEN INSIDE CONTAINER CLASS ONLY & THE PROPERTIES NOW ON APPLIES ON THE ITEMS PRESENT INSIDE THE CONTAINER !! */
+        .item {
+            color: white;
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+        }
+        /* By default : the items are ordered in the order we wrote them in the body tag ! */
+        /* SO, WE CAN USE THE ORDER PROPERTY TO CHANGE THE ORDER OF ITEMS DIRECTLY THAT WHICH SHOULD APPEAR BEFORE WHOM: MAKE THEIR ORDER NUMBER SUCH THAT COMPARED WITH EACH OTHER WHEN : THEN LOWER ORDER NUMBER COMES BEFORE THE OTHER ONE & SO ON.... */
+        /* when order is same of two of them ; then they appear in the order in which we wrote them in the body tag ! */
+        .order-1{
+            order:1;
+        }
+        .order-2{
+            order:2;
+        }
+        .order-3{
+            order:3;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <!-- also, always multiple classes are seperated by spaces in between  -->
+            <div class="item order-1">1</div>
+            <!-- MORE THE ORDER VALUE : THE ITEM COMES MORE LATE : ITS LIKE RANK : LOWER THE RANK | LOWER THE ORDER ; EARLIER IT COMES ; here : 1 has lower order so it comes before 2 & rest items that don't have order class in them : have a default order 0 so comes before the order 1 and 2 of course & they  so comes always before these & remains placed in the order in which we wrote them here in the body tag !! -->
+            <div class="item order-2">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+            <div class="item">7</div>
+            <div class="item">8</div>
+            <div class="item">9</div>
+            <div class="item">10</div>
+            <div class="item">11</div>
+            <div class="item">12</div>
+            <div class="item">13</div>
+            <div class="item">14</div>
+            <div class="item">15</div>
+            <div class="item">16</div>
+            <div class="item">17</div>
+            <div class="item">18</div>
+            <div class="item">19</div>
+            <div class="item">20</div>
+            <div class="item">21</div>
+            <div class="item">22</div>
+            <div class="item">23</div>
+            <div class="item">24</div>
+            <div class="item">25</div>
+            <div class="item">26</div>
+            <div class="item">27</div>
+            <div class="item">28</div>
+            <div class="item">29</div>
+            <div class="item">30</div>
+            <div class="item">31</div>
+            <div class="item">32</div>
+            <div class="item">33</div>
+            <div class="item">34</div>
+        </div>
+    </main>
+</body>
+</html>

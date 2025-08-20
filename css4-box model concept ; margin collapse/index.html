@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Models -- tetsing</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* these are the properties to be given to all the elements/tags having this common box class */
+        .box{
+            background-color: yellow;
+        }
+        /* now box1,box2,.... are the individual properties to be given to each box individually ; box was the property common to all the boxes as all hasd one class as box in common inn all !! */
+        .box1{
+            color:rgb(153, 42, 42);
+            padding: 10px; /*gives 10pixels padding from alll 4 sides on box1 class vale elements*/
+            margin:5px;
+            border:5px solid blue;
+            height:200px;
+            box-sizing: border-box;
+        }
+        .box2{
+            color:green;
+            padding: 10px; 
+            margin:5px;
+            border:5px solid blue;
+            height:200px;
+            box-sizing: border-box;
+        }
+        /* Margin collapse concept comes here that : both have same margin pixels so in between them why is it not 5+5=10 px gap in between both boxes; its because margin collapse concept tells whenever two margins overlaps then maximum of the two gets applied there: can see the attached image for reference too !! : like between box2 and box3 maxm margin is 25 ; so they have 25px margin between them; not 25+5 = 30 between them due to this concept of MARGIN COLLAPSE !! */
+
+        .box3{
+            color:orange;
+            padding: 10px; 
+            margin:25px;
+            border:5px solid blue;
+            height:200px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">I am box1</div>
+    <div class="box box2">I am box2</div>
+    <div class="box box3">I am box3</div>
+</body>
+</html>

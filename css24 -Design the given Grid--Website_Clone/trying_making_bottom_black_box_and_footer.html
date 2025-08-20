@@ -1,0 +1,267 @@
+<!-- step1 : we copy paste the navbar we made in "css22" folder -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- step12 : view page source > ctrl+f for findbar > title > copy-paste title of webpage of ultra-edit here in your clone !! -->
+    <title>Download UltraEdit text editor for Windows</title>
+    <link rel="stylesheet" href="test.css" />
+    <!-- step 19 : we sent the css to a new file and linke dusing link css above : as  the file was becoming too large : so now steps will be in both file so see accordingly now !!-->
+    <style></style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img
+            src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2.png"
+            alt=""
+          />
+        </div>
+        <div class="right">
+          <ul>
+            <li>
+              <span>Products</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>Pricing</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>Resources</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>About Us</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <img
+                width="40px"
+                src="https://www.ultraedit.com/wp-content/uploads/2022/10/Boxes.png"
+                alt=""
+              />
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <!-- step2 : so after navbar in header now we make the main content of the webpage here : create a section and write it inside of that !! -->
+    <main>
+      <section class="first">
+        <!-- step3 : made it into a span (inline element) as it was in a single line : img added inside the span too , as we want that orange image to be in 1st line too !!-->
+        <span>
+          <!-- : use b tag to make the given text bold here too !! -->
+          Download <b>UltraEdit</b> for Windows
+          <img
+            src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png"
+            alt=""
+        /></span>
+        <!-- step4 : we keep rest of the content inside div so that style can be applied on it later -->
+        <div class="para">
+          Download and try before you buy it! This download includes the full
+          Windows version of the text editor.
+        </div>
+        <!-- kept it in button alag se to go in new line and also look like a button !! -->
+        <div class="button">
+          <button>Download Mac or Linux version</button>
+        </div>
+      </section>
+
+      <section class="second">
+        <!-- step12 : now new section created fpr the part below now : and lets keep them in a new div tag : use span to keep them in same line -->
+        <div class="img-texts">
+          <!-- step23 : add the image there by taking url from the website using Inspect -->
+          <img
+            width="75px"
+            src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_logo_icon_white.png"
+            alt=""
+          />
+          <span class="big">Download UltraEdit</span>
+          <!-- step13 : keep in seperate class as we have to keep them smaller than the above span -->
+          <span class="small">
+            v2025.0 (released 2025-06-06) | Hotfix information</span
+          >
+        </div>
+        <!--step15 : now in new div , lets create the grid we have below -->
+        <div class="grid">
+          <div class="item">
+            <!-- step 16 :  create these in a particular class names as all items in the grid are similar in look , they all have a language written ; and two different colored buttons blue & green : so each button now belongs to these two classes now : btn & color-name !  -->
+            <div class="item-lang">English</div>
+            <!-- step 32: we can add links now for the file by downloading it from official website and putting it her e: you can downlaod more files and exact files too : for now we are just putting same file names everywhere to make the buttons clickable !! -->
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <!-- step23 : replicate the item made above 10times for the 10 languages present in the website -->
+          <div class="item">
+            <div class="item-lang">Deutsch</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">Italiano</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">Español</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">français</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">Português brasileiro</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">日本</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">한국어</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">华语</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+          <div class="item">
+            <div class="item-lang">華語</div>
+            <button class="btn blue">
+              <a href="ue_english_64.exe">Download 32-bit</a>
+            </button>
+            <button class="btn green">
+              <a href="ue_english_64.exe">Download 64-bit</a>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="third">
+        <div class="gridbox">
+            <div class="blackitem1">
+                <div class="larger">Join the UltraEdit newsletter</div>
+                <div class="smaller">Sign up for our newsletter and receive emails for the latest news, blogs, and special deals on UltraEdit.</div>
+            </div>
+            <div class="blackitem2">
+                button here
+            </div>
+            <div class="blackitem3">
+                <div class="b1">EXE or MSI?</div>
+                <div class="b2">The EXE builds of our products are the preferred download for most of our users, running Windows 10 and later.</div>
+                <div class="b2">We make MSI builds available for bulk or silent deployments (command line, GPO, SCCM, etc.). Get the UltraEdit MSI installer.</div>
+                <div class="b1">Free trial period</div>
+                <div class="b3">This application comes with a free, fully functional 30 day trial period. After the trial period expires, you must purchase a license to continue using it.</div>
+            </div>
+        </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

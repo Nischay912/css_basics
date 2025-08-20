@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries in CSS</title>
+    <!-- To change styles when viewing website in different devices.
+     ITS USED TO CREATE RESPONSIVE DESIGNS i.e DESIGNS FOR DIFFERENT/VARIOUS DEVICES-->
+     <style>
+        body{
+            background-color: red;
+        }
+        /*SYNTAX : @media only|not mediatype and (expressions){
+             "css code written here"
+        }*/
+        /*i.e : @media tells that we are writing a media query ; then we mention not OR only : which means that either show only if this mediatype is present OR never show on this mediatype*/
+        /* mediatype can be : screen (for phone, laptop, ipad,etc. that have a screen) , all (for all mediatypes), print (for viewing website on a printer) & speech(for those who can't see , so they use speech-devices) */
+
+        /* NOTE: WE USE BREAKPOINTS WHEN USING MEDIA QUERY i.e WE ASSUME THAT 455PX IS BREAKPOINT FOR MOBILE DEVICES THEN WE CAN USE MAXWIDTH LETS SAY 750PX FOR IPADS AND TABLETS ; THEN FOR MAX WIDTH 1920PX LETS SAY WE WILL STYLE FOR LAPTOPS AND MONITORS AND THEN AFTER THAT SOME ULTRA-WIDE MONITORS OF HIGH WIDTH : FOR THEM AGAIN WE CAN STYLE THEM USING SOME OTHER @media QUERIES THERE !!*/
+
+        /* WE ALWAYS USE MEDIA QUERY WHEN WRITING RAW CSS PROJECTS : TAILWIND CSS AND BOOTSTRAP USES MEDIA QUERY BEHIND THE HOOD : SO WE DON'T USE DIRECT MEDIA QUERY THERE !! BUT REMEMBER MEDIA QUERY IS THERE TOO, ITS JUST BEHIND THE HOOD, NOT DIRECT LIKE THE RAW CSS HERE !!*/
+
+        @media only screen and (max-width:455px){ /*can use min-width too; it will be just vice-versa*/
+            body{
+                background-color: magenta;
+                /* TO TEST THIS :If you go on inspect mode and then device emulation and try to reduce width of screen : then it will appear the deafult body color red : and if it becomes less than 455px then the styles written in this media only screen will be applied ; as it is valid till maxm width reaches 455 px only : after which it wont apply if width becomes more than the max width here !!; */
+            }
+            .boxes{
+                flex-direction: column;
+                /* now : after applying this you tell that till the max width is 455 px we will have the flex direction column i.e boxes lined one below the other as then this @media style condn exists , but after that this condn violated so again display flx gets activated and they come back again in same horizontal line after 455px width : TRY DOING USING INSPECT AND DEVICE EMULATION BY TRYING TO SCROLL FORM BOTH SIDES REDUCING SCREEN SIDES AND TESTING WHEN IT GOES BELOW 455px THERE !! */
+            }
+        }
+
+        @media only screen and (orientation: landscape) /*can be landscape or portrait*/{
+            body{
+                border: 3px solid aqua;
+            }
+            /* So, this border will be applied to the elements in body tag : when its landscape mode & not visible in portrait mode */
+            /* Same can be applied with orientation:portrait for vice-versa results here !! */
+
+            /* Portrait : when height > width */
+            /* Landscape : when width > height */
+
+        }
+
+        .boxes{
+            display: flex; /*to keep them in same horizontal line instead of dropping down*/
+        }
+        /* SO, NOW IF WE INSPECT AND TRY TO SCROLL AND SHRINK THE DEVICE'S SIZE : THEN THESE BOXES GETS COMPRESSED AS WIDTH DECREASES !! */
+        .box{
+            height:123px;
+            width: 123px;
+            background-color: rgb(45, 237, 134);
+            padding:10px;
+            margin:10px;
+        }
+     </style>
+</head>
+<body>
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+</html>

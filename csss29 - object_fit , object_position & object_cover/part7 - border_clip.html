@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background-Clip Demo</title>
+    <style>
+      body {
+        display: flex; /*to make the three images that are part of this "body" container : to be in same line and jsutify content centre to be at centre of <body> container here */
+        gap: 20px; /*gaps between images (items here) */
+        justify-content: center;
+        align-items: center;
+        height: 100vh; /*sets height of body : kept 100vh so that it allows align-items to work and make images come at centre of screen : as container is whole body here : so must be of full height of viewport/screen in order to do so : as body initially is single liny only in one way : so needs some height in order for align-items to work and make it vertically central too !! : you can put border to body to understand so that whats its height without this height 100vh : snad so its needed to vertically align at centre as whats the point of coming at centre of screen if container of items is just horizontal !! */
+
+        border: 2px solid black; /*if height not given then you can see its of no height so we cant align at centre of scren thats why some height was given above to this <body> which is the conatiner here containing the images which are the "items" here !!*/
+        background-color: #eee;
+        font-family: sans-serif;
+      }
+
+      .box {
+        width: 200px;
+        height: 200px;
+        border: 10px solid black;
+        padding: 20px;
+        background-image: url("https://images.unsplash.com/photo-1575936123452-b67c3203c357?q=80&w=400");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        line-height: 160px; /*adds height/space between lines if multiple lines there : else if a single line of text is there : it tells the spacing of text from top !!*/
+      }
+
+      /* What we See Now :-
+
+        border-box  : Background image goes under the border too !
+        padding-box	: Image stays inside padding, doesn’t go under border , but remains to the inside side of the border !
+        content-box	: Image is only in the inner content area, border & padding are not covered !
+        
+      */
+
+      .border-box {
+        background-clip: border-box;
+      }
+
+      .padding-box {
+        background-clip: padding-box;
+      }
+
+      .content-box {
+        background-clip: content-box;
+      }
+      /* THIS CAN BE USED TOO : SEE ITS USAGE AND ALL IN ITS MDR REFERENCE BY HOVERING CURSOR OVER "BACKGROUND-CLIP" AND GOING TO MDR-REFERENCE FORM THERE !!
+      
+        background-clip: text;
+        color: transparent;
+        text-shadow: none;
+    
+    */
+    </style>
+  </head>
+  <body>
+    <div class="box border-box">border-box</div>
+    <div class="box padding-box">padding-box</div>
+    <div class="box content-box">content-box</div>
+  </body>
+</html>

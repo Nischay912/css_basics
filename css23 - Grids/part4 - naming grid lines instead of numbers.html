@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+
+            /* we gave names to the column lines like these : teesra is not a column we made as we have only 120px and 100px columns made [teesra] is acyually we named the 3rd line ther e: as when you see the grid on INSPECT : it shows three lines even though we made only 2 columns which is obvious : as two columns means three column-lines : by logic !! */
+            grid-template-columns: [pehla] 120px [doosra] 100px [teesra];
+
+            /* same as saw above can be done for rows too */
+            grid-template-rows: [pehla-row] 100px [doosra-row] 100px [teesra-row] 100px [fourth];
+        }
+        .item {
+            border: 2px solid purple;
+            height: 60px;
+            /* width: 60px; */
+        }
+
+        .item-4{
+            /* CAN USE THE NAMES LIKE THESE NOW ; TO TELL THAT ITEMS TAKE SPACES FROM WHICH ROW TO WHICH ROW & FROM WHICH TO WHICH COLUMN !! */
+            grid-row: pehla-row/doosra-row;
+            grid-column: pehla/doosra;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div>
+    </div>
+</body>
+</html>

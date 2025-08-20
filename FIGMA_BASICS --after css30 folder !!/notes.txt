@@ -1,0 +1,46 @@
+Figma is used to design the webpage , apart from coding the webpage.
+
+figma.com/community : has various figma design files already created by someone that we can use for designing too.
+
+figma.com > top-right : Design > Change name of file form Untitled to Whirlpool Website.
+
+Go on frames option and choose Desktop from there. Drag and adjust the screen.
+
+Choose rectangle and draw rectangle for navbar. Fill it with black color using "fill" option.
+
+Choose Text option & write Whirlpool in navbar. From down-drop arrow near mouse icon choose scale to drag and resize the text : else yhou can't.
+
+go on figma community in new tab and search icons : select filter to "Free" : go to files+templates : choose any : open in figma _ click it : ctrl+scroll to zoom it on PC or directly zoom in for laptop and select any : ctrl c + ctrl c in our website we were creating.
+
+again use scale to scale it if you want : then right click : bring to front : design : fill color if want or change colors.
+
+Use text button and write texts in navbar copy Home and ctrl v : then double tap each of them to chnage their names if wanted.
+
+go to shape icon : choose circle : hold shift and drag : for perfect circle : without shift you can draw any shaped ellipse you want. Fill any color you want in them.
+
+When rectangle drawn you can click on it and hold and drag the small circles on its 4 corners to give "border-radius" to them.
+
+You can export you creation in any type of document you want using the "Export" option.
+
+We can create multiple pages and create different designs on differnet ones OR zoom out current frame and make new frame form tic-tac-toe option below : and now choose it for a new type of device and make it beside it now : IT IS USEFUL WHEN POSTING IN COMMUNITY SO THAT DIFFERENT DEVICE'S DESIGNS BECOMES USEFUL FOR PEOPLE TO VIEW , CHOOSE & USE ACCORDINGLY.
+
+So now we can zoom in & work on phone's screen now. Put navbar using rectangle. Fill with black again.
+
+Can go on apps icon below in toolbar > search place image/video : and add image. Can rotate it now or resize using various option : Click on Image written below fill now : and can add various filters to the image. Can even click on image written there , hover over image there dislplayed after clicking and then upload form computer do to : change/replace that image.
+
+Locofy is plugin that can be searched again from the app icon there & then used to convert figma design to code upto some extent !!
+
+We can use slice option : whose shortcut written S there press it directly to slice some portion from website and then export it, We can export as .SVG file also thats used in web_dev & later open that file : right click > view page source > to get the code for that SVG file in order to be used.
+
+Can use pen tool to connect many points and then use the curve icon to curve from certain points : once finished click the X cross icon : again use pen tool to draw middle part of leaf and then fill colors and so on.
+
+After creating select whole using cursor creating rectangle around it and selecting it > right click > create component > rename on sidebar by double clicking > press enter > go on assets written there in sidebar > seacrh "leaf" that we renamed component to > insert and use however many times you want to use it now.
+
+Hue : color or shade : REMEMBER : NOTE : JUST FOR KNOWLEDGE😁😊!!
+
+Also you can send some shape behind some other shape using : select > right click > bring to fornt/send to back ....so on!
+
+So, basically FIGMA is used to get idea about design of the webpage designed by DESIGNERS , that they send to developers in order to code it : AND/& OF-COURSE : WE CAN ALSO USE FIGMA TO EXPORT ICONS AND IMAGES , etc : So, we should be knowing what figma is incase some Designer sends us a figma file in order to design it anytime and so on .. : we can thus also take any design from community > open in figma > click on lock button on sidebar to unlock its layers and components and can get to know what all is there copy/paste/export or use it & for various other purposes and so on ..
+
+THANK YOU !!
+

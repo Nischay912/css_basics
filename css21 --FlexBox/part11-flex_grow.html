@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        .container {
+            border: 2px solid orangered;
+            height: 80vh;
+            display: flex;
+        }
+        .item {
+            color: white;
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+            /* by default : flex-grow is 0 of all items */
+            flex-grow: 1;
+            /* this makes each element to distribute the space that they had in the row of the container in which they are equally among each other  */
+        }
+        .order-1{
+            order:1;
+        }
+        .order-2{
+            order:2;
+        }
+        .order-3{
+            order:3;
+        }
+        .item-1{
+            flex-grow: 8;
+            /* this makes 8:1 proportion,(as it has 8 and othershad 1 flexgrow as we set earlier above too in .item there) ,proportion for taking the extra space left in the row of container formed by gaps : so flexgrow 2 takes (twice)more space than others now & so on.... */
+
+            /* BEST PRACTICE IS TO GO TO INSPECT AND INCREASE THE FLEXGROW OF THEM ONE-BY-ONE AS MUCH WE WANT : SO THAT EACH ONE OF THEM CAN GROW TO HOWEVER WIDTH WE WANT IN THE SAME ROW BASED ON THE FLEXGROW NUMBER THEY HAVE  ; LARGER THE NUMBER MORE PROPORTION OF SPACE IT TAKES THAN THE OTHERS : (HERE SPACE REFERS TO THE EXTRA GAPS PRESENT BETWEEN THEM ; IT DISTRIBUTES THEM AMONG THEMSELVES : SO THAT THEY ALL REMAIN IN SAME ROW TOO BUT HAVE GROWTH OF ONE MORE THAN OTHER IF NEEDED & SO ON ....)  */
+
+            /* IN SIMPLE TERMS : IT MAKES ALL ELEMENTS NOT TO OVERFLOW BUT REMAIN IN THE SAME ROW OF CONTAINER & MAKE THE 8 FLEXGROW ONE TO TAKE 8 TIMES THE SIZE TAKEN BY OTHERS I.E 8 OF THE OTHERS TOGETHER FORM THIS ONE & THE 8 WHICH FITS IN IT ARE NOT THE ORIGINAL ONES THAT WE HAD AT FLEXGROW 0 , BUT AS THE FLEXGROW OF ONE OF THEM INCREASES OTHER DECREASES IN WIDTH BY LOGIC TO FIT; SO THE FINAL WIDTH OF THE SMALLER ONES : USS WIDTH KA 8 TIMES WIDTH NOW IN FLEXGROW 8 VALA HOGA NOW !! */
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+             <div class="item item-1">1</div>
+            <div class="item item-2">2</div>
+            <div class="item">3</div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>

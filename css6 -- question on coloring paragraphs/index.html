@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise-2</title>
+    <style>
+        /* METHOD-1 */
+        p{ /*common for all paragraphs*/
+            background-color: blue;
+            color:pink;            
+        }
+        div p:first-child{ /*special for all paragraphs that firt child of their div tags*/
+            background-color: yellow;
+            color:red;
+        }
+        /*another way : METHOD-2
+
+        p{ /*common for all paragraphs
+            background-color: blue;
+            color:pink;            
+        }
+        div p:nth-child(1){ its applicable now for 1st child only ; for 2nd child only put(2) and so on.. so now only 1st child is red and yellow rest are blue and pink as defined above common for all  
+            background-color: yellow;
+            color:red;
+        }
+
+        WRONG way : as >p means direct child of div ; not 1st child NOO : here all p are direct childs of div only as there is no other tags inside in between div and p here ; so applies to all !!
+
+        p{ /*common for all paragraphs
+            background-color: blue;
+            color:pink;            
+        }
+        div>p{ /*special for all paragraphs that firt child of their div tags
+            background-color: yellow;
+            color:red;
+        }*/
+    </style>
+</head>
+<body>
+    <!-- QUESTION HERE -->
+    <!-- Write html and css code to style a paragraph inside a div which contains 3 other paragraphs. The first paragraph must have background color yellow and text color red. The other paragraphs must have background color blue and text color pink. This should happen for paragraphs in both the <div> tags here. The HMTL is written below for your reference. Do not change this html -->
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita explicabo consectetur dicta fuga ea at vitae suscipit, repellendus illum deleniti laboriosam ipsa distinctio.</p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
+    </div>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita explicabo consectetur dicta fuga ea at vitae suscipit, repellendus illum deleniti laboriosam ipsa distinctio.</p>
+        <p>I am another para</p>
+        <p>I am also another para</p>
+    </div>
+</body>
+</html>

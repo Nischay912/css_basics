@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part-4</title>
+    <style>
+        .c1{
+            border: 5px solid black;
+            background-color: aqua;
+            font-size: 2rem; /*2*16px of default = 32px*/
+        }
+        /* height of c1 class we want to be of a minm height so that since its main body of page it should be of some height , so that footer when placed later looks at bottom of page and not in the middle-way , UNLIKE c2 class above here !! */
+        /* So, for that we use min-height and in same way min-width !! */
+
+        .c2{
+            border: 5px solid black;
+            background-color: magenta;
+            font-size: 1.2rem;
+            min-height: 80vh;
+        }
+        /* no need of max width and max height as it automatically keeps increasing its height and width as the number of texts in the box keeps increasing */
+    </style>
+</head>
+<body>
+    <div class="c1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore accusamus molestias nostrum ipsum possimus blanditiis earum cupiditate soluta voluptas maiores nulla magni, aspernatur itaque sint ipsam necessitatibus sequi voluptates eveniet consequatur laborum aperiam quam tempora ipsa! Provident, veniam quis quas nobis iste similique delectus aut.</div>
+
+    <div class="c2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui non, mollitia cupiditate iusto exercitationem minima adipisci veritatis necessitatibus. Explicabo minus ipsa consequatur voluptas.</div>
+</body>
+</html>

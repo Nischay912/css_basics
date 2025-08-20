@@ -1,0 +1,183 @@
+.logo {
+  width: 82px;
+  height: 34px;
+}
+.logo img {
+  width: 82px;
+  scale: 2.6;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.right ul {
+  display: flex;
+  align-items: center;
+  gap: 54px;
+}
+.right ul li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  font-family: "Segoe UI";
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.right ul li span {
+  padding: 0px 10px;
+}
+/* step4 : design the .first class */
+.first {
+  display: flex; /*to use flexbox*/
+  flex-direction: column; /*done to make the texts fall one below the other like the website we are creating*/
+  /* make them come at the centre of screen */
+  justify-content: center;
+  align-items: center;
+  /* step6 :use gap property in our flexbox now ; and paddings, margins,etc to create gaps between the texts and between text and other elements in the webpage !! 
+        WE ALWAYS START BY KEEPING GAP PADDING AT 0PX EACH ; THEN GO TO INSPECT > SELECT FLEXBOX > USE UP|DOWN ARROW KEYS TO ADJUST AND SEE > THEN COPY THOSE VALUES AND PASTE HERE FOR PERMANENT CHANGE HERE ;PRO TIP : THERE YOU CAN HOVER YOUR CURSOR OVER PADDING TO SEE THE COLORED AREA SHOWING WHERE AND HOW MUCH PADDING IS , SAME FOR GAP !!*/
+
+  gap: 45px; /*gap needed for gap between the two rows in the flexbox*/
+  padding: 60px; /*for gap from margin-border to the content inside the flexbox : refer box model diagram for the same !!*/
+
+  /* step7 : Margin is needed too now as we want space below button of : "download mac .." too from the bottom  : you can use inspect > slect flexbox > hover cursor over these values of margin there to see where margin lies in a colored region shown there & adjust value susing up|down arrow keys easily there ; and then finally copy here  :: start margin also form 0px here and adjust and paste after seeing in INSPECT there !!*/
+  margin: 30px;
+  /* step27 : made 30 from 60 inorder to have less space between bottom and above sections */
+}
+
+.first span {
+  /* step5 : add these fonts using inspect > computed > search font there to get the font used in the ultraedit website !! */
+  font-family: "Segoe UI";
+  font-size: 48px;
+  font-weight: 500;
+}
+/* step8 : adjust font of the bottom text there by seeing font family and size form the original website : inspect > select element > computed > search font > paste here !! */
+.para {
+  font-family: "Segoe UI";
+  font-size: 24px;
+  /* step10: make the text come at centre and also the texts "verison of text editor" was from new line : so we give width to this div to adjust it : no need for height as by rule it auto adjusts height if we give just the width : so idea is to have same height and keep increasing width from "inspect" > select the texts > width : opx se start and increase using up|down arrow key till you get "verison of text editor" from new line & then finally align text inside div at the center !! */
+  width: 44vw; /*USE VW NOT PX ELSE WHEN WE CHANGE SIZE OF DEVICE USING DEVICE EMULATION IN MEDIA QUERY : SOME PARTS WILL JUST GO OUT , SO BETTER TO HAVE SUCH A WIDTH THAT IT ADJUSTS TO 80% OF VIEW (VW)  BY ITSLEF SO USE VW NOT PX HERE !!*/
+  text-align: center;
+}
+/* to access img inside section inside span : use like this in order to prevent other images of webpage to not be affected by this !! */
+section span img {
+  /* step9 : adjust this to resize that orange image */
+  width: 150px;
+  margin: 0px 10px; /*in order to adjust its gap from side sby 10px and 0px form top-bottom*/
+}
+/* step11 : we can now style the button : use the color and fonts used from the website by copy-pasting  from "INSPECT" : and then design here !!*/
+.first button {
+  font-size: 14px; /*seen from inspect of original website*/
+  color: white;
+  background-color: #00b6d1;
+  padding: 15px 15px; /*to make the text inside button to have spacing from top-bottom & left-right both : so we have this padding done : DON'T TRY TO INCREASE SIZE OF FONT AS ITS NOT CORRECT WAY : PADDING INCREASES BUTTON SIZE AND EVERYTHING AND MAKE SYOUR BUTTON AS EXACT REPLICA !!*/
+  text-transform: uppercase; /*make all uppercase*/
+  font-weight: 800; /*saw from inspect of ultraedit website*/
+  border-radius: 5px; /*curve the border*/
+  border: none; /*to remove the border from the button !!*/
+}
+/* step14 : create the second section as a flexbox too now !! */
+.second {
+  /* display: flex;
+        /* make direction column as we want all items later to come one below the other like the grid present below the texts on the website !! */
+  /* flex-direction: column;
+        HERE : WE HAVE KEPT IT COLUMN AS FLEX DIRECTION : SO LIKE LEARNT IN FLEX-AXIS : IN THIS CASE ALIGN-ITEMS MAKES IT HORIZONATLLY CENTRE ; NOT JUSTIFY CONTENT ; THATS WHY ALIGN-ITEMS USED HERE */
+
+  /* step26 : we removed display flex as was not making the text and img in top of grid to be at left most place ; so we add max-width which sets the maxm possible width taken by the whole section : so choose accordingly width to make boxes of grid look similar to website!!  */
+  max-width: 55vw;
+  margin: auto; /*to give margins from all sides equally and bring them to centre to screen !!*/
+}
+/* step17 : now we have these styles given to the two buttons we had here : we had the buttons in same format as the button we made above so cop*/
+.btn {
+  font-size: 14px;
+  color: white;
+  background-color: #00b6d1;
+  padding: 15px 15px;
+  /* text-transform: uppercase; make all uppercase */
+  font-weight: 750; /*saw from inspect of ultraedit website*/
+  border-radius: 5px;
+  border: none;
+  margin: 8px 0px; /*only top-bottom margin given no need of left right : reason is STEP 30 KE ANDAR KA STEP-5 THERE !!*/
+  /* step 31 : add designs to button by making cursor pointer to make cursor becoming human hand when brought over the buttons using cyrsor : pointer*/
+  cursor: pointer;
+}
+
+.btn a { /*i.e. apply on <a> tag present inside .btn class*/
+  /* step33 : we added " a href" in last step which made all text of buttons blue and underlined by default property of anchor tags : so lets remove it by doing color white as of the text and use :text-decoration: none;" to remove the underline form there : AND THESE PROPERTIES ARE FOR ANCHOR TAG (<a>) & NOT OF BUTTONS SO DONT PUT THIS INSIDE .btn , RATHER HAVE IT IN ".btn a " HERE ONLY!! */
+  color: white;
+  text-decoration: none;
+}
+
+/* step18 : set color to green one by copying from original website by doing inspect !! */
+.green {
+  background-color: #5cb85c;
+}
+/* step20 : now deisgn the box in which the buttons and language is written inside */
+.item {
+  /*this was the item in which all were there !!*/
+  background-color: #f9f9f9; /*took the bg color from inspect in the ultra edit website !!*/
+  border-radius: 8px; /*to curve the border*/
+  padding: 25px; /*to add padding of this much from all 4 sides to items inside the .item container*/
+  text-align: center;
+}
+/* step21 : now desgin the font and all for the language written inside the .item container */
+.item-lang {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /*taken from inspect > that ultraedit website */
+  font-size: 28px; /*set accordingly*/
+  font-weight: 700; /*to bold it*/
+  text-align: center; /*to bring at center*/
+  padding-bottom: 62px; /*to pad it from bottom to have space between text and the buttons below*/
+}
+/* step22 : desgin the grid with these items inside it  */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /*as in website also we have three columns there*/
+  /* step24 : put spaces between the grid items using "gaps */
+  gap: 25px;
+}
+/* step24 : design the big and small texts presnt over the grid */
+.big {
+  /* took the size and font from original website using "INSPECT */
+  font-size: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /* align-self: center; */ /*can be done to keep smaller text at centre and larger at top OR the other way is using margin giving from the top as done below in step28 !!*/
+  margin-left: 28px; /*step29 : to make space between image UI and the larger text there !!*/
+}
+.small {
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 20px;
+  /* step28 : this dont to give some space to small text from top in order to make it look like subscript of larger text inorder to look similar to the website !! */
+}
+/* step25 : now we want to make the img-big-small texts to be at left end not centre : so make their div as flex box and push them at start : SO WE REMOVE DISPLAY FLEX : as it was making things centre , even making it start was not working : so now go to step26 there !! */
+
+/* step27 : now we want the text near UE logo to be present at top of UE image not at its foot/bottom : so lets make it flexbox and do*/
+.img-texts {
+  display: flex;
+  align-items: start; /*not do justify-content as we want to make text vertically at start not horizonatlly items to come at the start : */
+}
+
+/* step30 : it was told in question to have media query : i.e. as when we resize the device size using inspect > scrolling sidebars of screen to reduce size & checking : then the grid items must come in a single vertical line ; in order to prevent the structure of the website to be destroyed un-necessarily when the device changes !! */
+/* STEPS INSIDE IT COMES AS : 
+    1) PUT A RANDOM CODE INSIDE THIS MEDIA QUERY LIKE BACKGROUND COLOR RED OF BODY FOR SOME MAX-WIDTH ; LIKE PUT FOR 900PX BACKGROUND RED ; AND CHECK IF ITS WORKING OR NOT 
+    2) THEN WE CAN ADJUST THE MAX WIDTH NUMBER AFTER WHICH WE WANT CHANGES TO HAPPEN ACCORDINGLY AS PER OUR WISH & WEBSITE'S LOOK : PREFER TO CHOOSE SUCH A NUMBER AFTER WHICH WE SEE DURING INSPECT > SCROLLING FORM SIDE : THAT THE GRIDS BECOME VERY BAD LOOKING AND BEGIN TO BREAK THE WEBSITE'S LOOK : lets put 910px for now as per my opinion!!
+    3) NOW WE PUT VALUE AS "1FR" AS NOW WE WANT ONLY 1 COLUMN AFTER BREAKING POINT : AND THUS WE SEE THAT ON SCROLLING LEFT , GRIDS COME VERTICAL WHEN REACHES 910PX AND LESS
+    4) BUT A PROBLEM IS COMING THAT THE BUTTONS ARE NOT APPEARING CENTRALLY ALIGNED SO WE DO CHANGES TO MAKE IT SO !!
+    5) WHILE MAKING DEVICE SMALLER AND CHECKING IN INSPECT : THE BUTTONS APPEAR SOMETIMES JUST ABOVE AND BELOW EACH OTHER , SO LETS ADJUST MARGIN  OF TOP BOTTOM FOR THAT CASE  : ALSO WE GIVE MARGIN : NOT PADDING AS PADDING MENS SPACE INSIDE BUTTONS : SPACE BETWEEN BORDER AND TEXT INSIDE , BUT MARGIN IS SPACE OUTSIDE BUTTONS : SO GIVE MARGIN TO MAINTAIN SPACE BETWEEN TWO BUTTONS HERE : CAN USE INSPECT > HOVER YOUR CURSOR OVER WIDTH , PADDING WRITTEN THERE IN INSPECT BOX USING POINTER TO SEE THE MARGIN : WHERE IT IS ON SCREEN USING COLORED AREAS & SAME FOR WHERE IS MARGIN , APDDING , ETC TOO !!!!
+    6)ALSO PX CHANGED TO VW IN .PARA : REASON IS THERE IN .para : GO SEE THERE 
+    7) WE NOW SEE THAT THE NUMBER OF MAX-WIDTH AS 910 IS NOT FEELING GOOD AS THE WEBSITE STRUCTURE BREAKS AND NOT LOOKS GOOD FORM 1118 px only as button size increases unnecesarily there /; SO WE SET IT FROM 910 TO 1118 NOW!!*/
+
+@media screen and (max-width: 1118px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  /* we can infact do this in general too so lets comment out from here and put in general in .item above */
+  /* .item{
+    text-align: center;
+  } */
+  /* we should make it in general only in the .btn as normally in 2048 resolution width we have buttons not one over other ; so instead of giving margin just after/before some max width in this media query why not give top-bottom margin in general in .btn{} so that whenevr it comes its seperated by some space to look good and avoid errors as deciding exact point of breakdown in max-width is obviously not easy practically here !! */
+  /* .btn{
+    margin: 15px 0px;
+   } */
+}

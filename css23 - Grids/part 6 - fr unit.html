@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids</title>
+    <style>
+        .container {
+            border: 3px solid maroon;
+            display: grid;
+            width: 80vw; /*to take 80% width of the view/of the viewport/of the screen : that we are viewing*/
+            grid-template-columns: 1fr 1fr 1fr;
+            /* makes the grid to have three columns each taking 1/3rd width of the total grid's width */
+            grid-template-columns: 1fr 2fr 1fr;
+            /* by doing this the middle column takes 2/4th width and others take 1/4th width each and so on....*/
+
+            /* THIS CAN BE USED SIMILARLY ON ROWS TOO BASED ON YOUR CHOICE !! */
+        }
+        .item {
+            border: 3px solid purple;
+            height: 60px;
+            /* width: 60px; */ 
+            /* commented out for now as we want it to take width as per mentioned in the container class above using the "fr" units */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+    </div>
+</body>
+</html>

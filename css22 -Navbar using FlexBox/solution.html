@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar</title>
+    <style>
+      .logo {
+        /* step3: adjust the height width for logo */
+        width: 82px;
+        height: 34px;
+        /* background-color: blue */
+      }
+      /* step10 : we can now remove the width,height and blue color we gave earlier for reference in .logo & now style img : NEVER DIRECTLY STYLE IMG AS IT MAY STYLE ALL IMAGES OF WEBSITE SO DO FOR LOGO KA IMAGE FOR BETTERNESS */
+      .logo img {
+        /* height: 34px; no need to give height it auto adjusts */
+        width: 82px;
+        scale: 1.6; /*step10.1 : add scale to make icon look bigger*/
+      }
+      nav {
+        /* step4 : make navbar as flexbox */
+        display: flex;
+        /* step7 : we go to inspect and see that which value to be selected for justify content : inspect > slect the flexbox whihc is navbar : as nav only is the container having the items >  justify content > backspace current value > up|down keys to get perfect value for our navbar we wanted > we conclude value to be "space-around"!!*/
+        justify-content: space-around;
+        /* step8: we use align items now as we have only one row in our flexbox , so align content not used : then we make it centre , so that the logo comes in same line as the list items : SAME USED IN .RIGHT UL FLEXBOX TOO */
+        align-items: center;
+      }
+      .right ul {
+        /* step5: making the list items as flexbox to make them come horizontal lined */
+        display: flex;
+        align-items: center;
+        /* step11 : we can now give gaps in the items of ul to have spacing in them */
+        gap: 54px;
+      }
+      .right ul li {
+        /* step6 : make right ke ul ka li ka list-style none to remove the markers/bullets*/
+        list-style: none;
+        /* <!-- step15: the arrows are looking not in same line as the texts there : and they are inside <li> : so we need to make them also display flex to come in same horizontal line
+                      : WE CAME TO KNOW THAT DISPLAY FLEX TO BE ADDED IN LI , BY DOING : INSPECT > CLICK POINTER AND GO TO THAT TEXT THERE WITH DOWN-ARROW > YOU WILL SEE THAT THE SELECTOR IN INSPECT BELOW SHOWS THAT ITS PART OF <LI> , RTHATS WHY WE GOT THIS IDEA !! */
+        display: flex;
+        align-items: center; /* can add align:center too , to get them in center too if they are not */
+
+        /* step14 : to set the font style, size and all : go to inspect > select that text using selector > go in computed > scroll down and search "font" > get details of it and copy in your code !! */
+        font-family: "Segoe UI";
+        font-size: 16px;
+        font-weight: 400;
+        /* step18 : add this cursor pointer on <li>> , so that : when we move our cursor on the list items , it becomes a human-hand shaped pointer : we can also add pointer only to down arrow  and not to the texts and all :by styling that (svg) alag se like shown further below commented out , but its ok for now here 😊!!*/
+        cursor: pointer;
+      }
+      /* svg{
+        cursor: pointer;
+      } */
+      /* step17 : add left-right padding as from top we dont want it to be displaced , but only want text and down-arrow to have spacing in between !! */
+      /* Also try to use right ka ul ka li vala span instead of just using span ; as it makes styling to that particular span only as we dont want other spans in the whole webpage to be affected , but want only them to be affected by it !! */
+      .right ul li span {
+        padding: 0px 10px;
+        /* syntax: padding : <top-bottom padding> <left-right padding> */
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <!-- step1 : make nav bar in header as we know navbar is header of webpage -->
+      <nav>
+        <div class="logo">
+          <!-- step9: open image in new tab from the website of ultra_edit and copy image url : ITS NOT GOOD PRACTICE AS THE WEBSITE MAY CHANGE ITS LOGO ; SO DON'T DEPEND ON OTHER WEBSITES FOR YOUR WEBSITE'S LOGO -->
+          <img
+            src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2.png"
+            alt=""
+          />
+        </div>
+        <!--step2 : for the logo make seperate and seperate for the right part of navbar !! -->
+        <div class="right">
+          <!-- step13: got to "hugeicons.pro" to get icons of down-arrow used there and copy paste the "svg" here after each of the items of taskbar !!-->
+          <ul>
+            <li>
+              <!-- step16: we can make all texts in span so that we can apply padding on them inorder to increase their distance from the down-arrows ; as we cant put padding in "li" as li contains the down-arrow too , both will have spacing which will still keep same space only between arrows and texts , but we want to increase it a bit so keep texts seperate in a span so thta they remain inline in the same line and padding now can be applied on them , seperately too !! -->
+              <!-- Last step : you can add anchor tag <a href ... > to look better too !! -->
+              <span>Products</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>Pricing</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>Resources</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+            <li>
+              <span>About Us</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="#000000"
+                fill="none"
+              >
+                <path
+                  d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </li>
+
+            <!-- step12 : put the logo of end by opening image in new tab and copy link -->
+            <li>
+              <img
+                src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png"
+                alt=""
+              />
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+  </body>
+</html>

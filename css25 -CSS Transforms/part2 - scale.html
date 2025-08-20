@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .container {
+            border: 3px solid magenta;
+            color: white;
+            width: 80vw;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            border: 3px solid rgb(93, 0, 255);
+            background-color: rgb(26, 122, 149);
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* used to scale it 1.6 times bigger */
+            /* REMEMBER THAT USING "INSPECT" IS ALWAYS HELPFUL AS IT HELPS TO JUST CLICK ON THE TRANSFORM PROPERTY THERE SELECT AND BACKSPACE ITS CURRENT VALUE AND THEN USE UP|DOWN ARROW KEYS TO TOGGLE BETWEEN THE PROPERTIES AND SEE WHAT SUITS THE BEST OF THEM !! */
+            transform: scale(1.6);
+            /* transform: scaleX(1.2);
+             *similarly scale in X and Y can also be used to scale long x-axis , along y or z axis : dircetion visualization can be done same as seen in rotation.html above !! */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

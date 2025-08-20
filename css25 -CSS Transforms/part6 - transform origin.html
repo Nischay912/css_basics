@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <!-- Uses of CSS Transforms is shown in the attached images img1, img2 ...so on !! -->
+    <style>
+        .container{
+            border: 3px solid magenta;
+            color: white;
+            width: 80vw;
+            height: 80vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box{
+            border: 3px solid rgb(93, 0, 255);
+            background-color: rgb(26, 122, 149);
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: rotate(45deg); 
+            /* OPEN INSPECT TO CODE THIS PROPERTY EASILY : inspect > select transform-origin : and adjust the x% y% to decide the point of rotation , translation, etc.... : basically refers to the point about which the transform will take place !!*/
+            transform-origin: 0% 0%;
+            /* by default its set to 50% 50% which means rotates about the centre ; if we do 0% 0% it rotates about the top left corner of the box : SO BASICALLY TRANSFORM-ORIGIN : X% Y%; VALUE OF X TELLS THE DISTANCE FORM TOP-LEFT HORIZONTALLY & Y TELLS DISTANCE FROM TOP-LEFT VERTICALLY ; FINALLY THAT (X,Y) WILL BE THE NEW POINT OF ROTATION,TRANSLATION ,,,BASICALLY THE POINT OF TRANSFORMATION : TO TRANSFORM ABOUT !! */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

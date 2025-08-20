@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rule-2</title>
+    <style>
+        h1{ /*ELEMENT SELECTOR*/
+            color:blue;
+        }
+        h2{
+            color:pink;
+        }
+        h3{
+            color:aqua 
+        }
+        .c1{ /*CLASS SELECTOR*/
+            color:red;
+        }
+        .c2{
+            color:green;
+        }
+        #id1{ /*ID SELECTOR*/
+            color:orange
+        }
+        [data-x=a]{ /*ATTRIBUTE SELECTOR*/
+            color:darkred
+        }
+        *{ /*UNIVERSAL-SELECTOR*/
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <!--If selectors are different then we follow specificity order : inline css > id selector > class or attribute selector > element selector > universal selector -->
+    <h1 style="color:magenta" class="c1 c2">inline css highest specificity : ignores style of classes</h1>
+    <h2 id="id1" class="c1 c2">id selector has 2nd highest specificity: ignores other styles given to h2 element selector or classes</h2>
+    <h3 class="c1 c2" data-x="a">Attribute created by us data-x more specificity over elemnt selector h3 : it has same specificity as class selector ; so between same selectors again rule-1 applied</h3>
+
+    <!-- IMPORTANT NOTE !! -->
+    <div>We prefer to use least specific style first, as later we can override it easily ; as using most specific CSS , can't be overridden by other CSS style selectors : SO WE PREFER TO USE LEAST SPECIFIC STYLE SELECTORS FIRST</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        .container { 
+            border: 2px solid orangered;
+            display: flex;
+            /* REVERSE MAKES THE TEXT IN ITEMS OF CONTAINER TO APPEAR IN REVERSE DIRECTION !! */
+            /* flex-direction: row; */
+            /* flex-direction: column; */
+            flex-direction: row-reverse;
+            /* flex-direction: column-reverse; */
+        }
+        .item {
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+            color: white; /*to give color to text written inside the items*/
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+            <div class="item">7</div>
+            <div class="item">8</div>
+            <div class="item">9</div>
+            <div class="item">10</div>
+        </div>
+    </main>
+</body>
+</html>

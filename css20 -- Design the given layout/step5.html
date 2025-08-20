@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solution</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        position: sticky;
+        top: 0;
+      }
+      main {
+        background-color: black;
+        color: white;
+        padding: 50px;
+      }
+      nav {
+        background-color: rgb(255, 134, 247);
+        height: 150px;
+      }
+      .container {
+        background-color: green;
+        margin: 12px 34px 0 34px;
+        display: flex;
+      }
+      .box1 {
+        background-color: rgb(251, 133, 133);
+        height: 700px;
+        width: 45%;
+        margin: 80px 80px;
+      }
+      .box2 {
+        background-color: rgb(72, 115, 255);
+        height: 700px;
+        width: 45%;
+        margin: 80px 80px;
+      }
+      footer {
+        background-color: rgb(188, 187, 187);
+        height: 90px;
+      }
+      .textbox {
+        padding: 80px;
+        border: 4px solid white;
+        border-radius: 54px;
+        font-size: 45px;
+        text-align: center;
+        margin: 30px 100px 100px 100px;
+      }
+
+      /* styling the circle : create circle using huge border radius to curve it to a perfect circle */
+      .orange-circle {
+         /* PREFERRED TO GO TO INSPECT AND DO THERE SO THAT YOU CAN ADJUST IT BETTER WAY THERE SEEING THE WEBSITE TOO ALONG-SIDE : AND THEN COPY THE CODE YOU GOT THERE HERE , TO SAVE THE CHANGES PERMANENTLY (aS WE KNOW THAT CHANGES MADE IN INSPECT ARE TEMPORARY ONLY , WHEN PAGE RELOADED IT VANISHES) !! */
+        right: 21px;
+        position: fixed; /*made fixed as per the layout instructions*/
+        bottom: 20px;
+        background-color: orange;
+        border: 2px solid orange;
+        border-radius: 50%;
+        /*50% used for perfect circle*/
+        height: 50px;
+        width: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <header><nav></nav></header>
+    <main>
+      <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+      </div>
+      <div class="textbox">
+        <p>Welcome to Sigma Web Development Express</p>
+      </div>
+      <!-- Creating the fixed orange circle that we wanted -->
+      <div class="orange-circle"></div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

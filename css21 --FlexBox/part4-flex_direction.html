@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        .container { 
+            border: 2px solid orangered;
+            display: flex;
+            flex-direction: column;
+            /* its default value is row , but can be made column in order to have the flex dircetion of items in the container column-wise vertically !! */
+        }
+        .item {
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>

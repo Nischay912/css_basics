@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <style>
+        /* FLEXBOX IS APPLIED ON CONTAINER OF ITEMS NOT ON THE INDIVIDUAL ITEMS : REMEMBER !! */
+        .container {
+            border: 2px solid orangered;
+            height: 80vh;
+            display: flex;
+            justify-content: space-between;
+            /*JUSTIFY CONTENT IS BASICALLY USED TO STYLE THE POSITION HORIZONTALLY */
+
+
+            /* The difference in space between and space around is just that the first one has spaces in between only not at start and end ; whereas in evenly it has there too !! you can check using inspect on the webpage there !! */
+
+            /* YOU CAN NOW GO TO INSPECT AND CHOOSE WHAT YOU WANT TO DO ON ITEMS BY MODIFYING VALUE OF JUSTIFY-CONTENT THERE by double tap value of justify-content : delete it then press down and up arrow to select the values and press enter for whatever you like !!
+            ; LATER WHATEVER YOU LIKE COPY THAT CODE HERE */
+
+            align-items: baseline;
+            /* ALIGN-CENTRE CAN BE STYLED WITH DIFFERENT VALUES TOO & ALIGN-CENTRE IS USED TO STYLE THE POSITIONS VERTICALLY i.e poistion them in the vertical direction ; whether evenly spaced , etc , so on .... */
+
+            /* The value : baseline is used to make the baselines of all items to come in the same level/line*/
+        }
+        .item {
+            height: 62px;
+            width: 62px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>

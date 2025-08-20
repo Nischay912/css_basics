@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox in CSS</title>
+    <!-- Its used basically to design the layout of a webpage easily -->
+     <style>
+        /* styling the container containing the items */
+        .container{ 
+            border: 2px solid orangered;
+            /* we put display:flex on container not on items */
+            display:flex;
+            /* it tells that we can now use the properties of flexbox :BY DEFAULT FLEXBOX MAKES THE ITEMS FROM LEFT-TO-RIGHT */
+        }
+        /* styling the items present inside the container */
+        .item{
+            height: 32px;
+            width: 32px;
+            background-color: purple;
+            margin: 5px;
+            border: 5px solid black;
+        }
+     </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </main>
+</body>
+</html>

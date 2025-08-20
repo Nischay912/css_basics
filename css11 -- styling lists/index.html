@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Styling</title> 
+    <style>
+
+        nav ul.c1 li{ /*to do styling for li present in "nav ka ul ka li" like this ; for c1 class vala ul*/
+
+            background-color: magenta; /*it applies on the list items only not on the marker ; so we can include marker inside list item ; by doing as below !!*/
+            list-style-position: inside;
+
+            border:2px solid black; /*used to apply borders on all the list items of c1 class vala ul !! */
+
+            list-style-type: "😊"; /*can be used to put emojis as the list marker/bullet : EMOJIS COMES FORM "WINDOWS+;" button */
+
+        }
+
+        nav ul.c2 li{
+            list-style: devanagari; /* : came to know about this and other things from inspect button on webpage and then in styles ; there we saw its display: is list-item by default*/
+            /* list consists of marker/bullet and a list item in each <li> */
+                
+            /* HOW WE CAN DO THERE ITSELF FOR FASTER PREVIEW CHECK THE INSPECT EXAMPLE IMAGE ATTACHED !! */
+        }
+
+        nav ul.c3 li{
+            list-style: none; /*done to remove the markers of list : DONE WHEN MAKING ACTUAL NAVBAR USUALLY*/
+        }
+
+        nav ul.c4 li{ 
+            list-style-image: url("https://user-images.githubusercontent.com/14011726/94132137-7d4fc100-fe7c-11ea-8512-69f90cb65e48.gif"); /*to add gif or image as the bullet/marker*/
+        }
+
+        /* we can add multiple properties together too like shown below !! */
+        nav ul.c5 li{
+            list-style: square inside; /*can use url too instead of square or any other bullet marker there*/
+
+            /* JUST A SMALL HINT WAY HOW WE MAKE NAVBAR USING THESE :-
+            Step1) Make display flex of the container "ul" of the list items like done in ul.c5 selector
+            Step2) Remove markers/bullets from navbar:- */
+            list-style: none;
+            /* Step3) add paddings to the list items to look a bit away from each other like a navbar !! */
+            padding: 23px;
+
+        }
+        ul.c5{
+            display: flex;
+        }
+
+    </style>
+    <!-- NOTE : IN INSPECT -> STYLES : WHATEVER WE WRITE INSIDE element.style : IT GETS ADDED AS INLINE CSS TEMPORARILY THERE FOR THAT SELECTED ELEMENT IN INSPECT !! -->
+</head>
+<body>
+    <!-- press ul>li*3 for shortcut -->
+    <nav>
+        <ul class="c1">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <ul class="c2">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <ul class="c3">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <ul class="c4">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <ul class="c5">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        
+    </nav>
+</body>
+</html>

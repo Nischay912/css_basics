@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solution</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        main {
+            background-color: black;
+        }
+        nav {
+            background-color: rgb(255, 134, 247);
+            height: 150px;
+        }
+        .container {
+            background-color: green;
+            margin: 12px 34px;
+            display: flex; 
+            /* make display flex to make them come in same line ,instead of falling one below the other */
+        }
+        .box1 {
+            background-color: rgb(251, 133, 133);
+            height: 700px;
+            width:45%; 
+            /* 50% width to make it 50% of its parent i.e the green container */
+        }
+        .box2 {
+            background-color: rgb(72, 115, 255);
+            height: 700px;
+            width:45%;
+        }
+    </style>
+</head>
+<body>
+    <header><nav></nav></header>
+    <main>
+        <div class="container">
+            <div class="box1"></div>
+            <div class="box2"></div>
+        </div>
+    </main>
+    <footer></footer>
+</body>
+</html>

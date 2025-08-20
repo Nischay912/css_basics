@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Centering the container on center of the screen as body is container of div tags here : and we apply flexbox on container always na !!*/
+      body {
+        display: flex; /* ADDED */
+        justify-content: center; /* ADDED */
+        align-items: center; /* ADDED */
+        height: 100vh; /*to make <body> to cover 100% view of the computer's screen ; so that align items can work and make the container come at exact centre ; if not written there may not be enough height for it to vertically align at center , so better to have a height of body of 100% view as compared to screen , so that thus it can work and align vertically using align-items too properly !!*/
+        background: #222; /* ADDED: Dark background for contrast */
+      }
+
+      .box {
+        height: 60px; /*decreased ball's size to make look better*/
+        width: 60px;
+        background-color: red;
+        border-radius: 50%; /*to make it a perfect circular shape*/
+        position: absolute;
+        /* position was set at 0 to keep it like given in question at bottom-left !! */
+        bottom: 0;
+        left: 0;
+        animation: x-axis 3s linear infinite; /*so we first test for it to move linearly along x for 3seconds and repeat infinte times*/
+        animation: y-axis 1s ease-out infinite alternate; /*then we check that along y axis it should bounce : so we keep ease out as we want it to ease-out like a ball that eases-out when bounces : i.e. it slows when going outside : keep it alternate fashion so that it repeats itself to-and-fro  : and lets keep it doing this infinite times : kept time to 1s not 3s ; else it was bouncing very slow !!*/
+
+        /* now merge these two so that it bounces while going forward !! */
+        animation: x-axis 3s linear infinite,
+          y-axis 1s ease-out infinite alternate;
+      }
+
+      .container {
+        position: relative;
+        height: 80vh;
+        width: 80vw;
+        background-color: #1e90ff;
+        overflow: hidden; /*to prevent ball to overflow out*/
+        border-radius: 15px; /*to round the corner of container*/
+      }
+
+      @keyframes x-axis {
+        from {
+          left: 0; /*initially keep at left : 0px*/
+        }
+        to {
+          left: calc(
+            100% - 60px
+          ); /*so it moves it so that box's left edge is at 100% of container's width and then stop ; whenever % comes : it means what % of the container !!*/
+          /* better to have this instead of only 100% as it then makes ball to overflow : so keep it this (100%-<width of ball>) so that the ball remains inside : 100% means container's full size: width as its left here !!*/
+        }
+      }
+      /* same do in y axis along top !! */
+      @keyframes y-axis {
+        from {
+          bottom: 0; /*initially keep at bottom : 0px*/
+        }
+        to {
+          bottom: 70%; /*so it moves it so that box's bottom edge is at 100% of container's height / can edit it if wants to jump to 70% or so and then stop ; whenever % comes : it means what % of the container !!*/
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="box"></div>
+    </div>
+  </body>
+</html>
